@@ -1,0 +1,232 @@
+{
+  "categories": [
+    "风格",
+    "角色",
+    "场景",
+    "道具",
+    "UI",
+    "建模",
+    "材质",
+    "渲染",
+    "动态",
+    "代码",
+    "音效",
+    "模板"
+  ],
+  "entries": [
+    {
+      "category": "角色",
+      "en": "A glamorous Western female singer in a red high-slit qipao, wavy red hair, holding a vintage stand microphone in her left hand and a playing card between the fingers of her right hand, smirking, on a 1930s Shanghai ballroom stage, calendar poster illustration style, high-angle shot, spotlight from above, highly detailed, cinematic",
+      "favorite": true,
+      "image": "images/calendar-poster-singer.webp",
+      "negative": "no text, no border, no calendar grid, no watermark",
+      "notes": "第一课练习改版。原稿漏风格要素。坑：月份牌自带边框/竖排字/日历格，不想要加负面词。双手动作分配左右手。俯视易被稀释，强化就把构图词往前放。",
+      "tags": "民国,旗袍,发牌员,21点,主视觉",
+      "title": "红旗袍女歌手 · 露露",
+      "zh": "穿红色高开衩旗袍的欧美女性歌手，红色波浪卷发，左手握复古立式话筒，右手手指夹一张扑克牌，嘴角带笑，站在歌舞厅舞台上，民国上海月份牌插画风，俯视视角，聚光灯从上方打下，高细节，电影质感"
+    },
+    {
+      "category": "角色",
+      "en": "Use the reference image for character and style consistency: same woman, same face, same red qipao, same calendar poster illustration style; change the scene to a card table where she deals playing cards, cards flying from her hand, no border, no text",
+      "favorite": true,
+      "image": "images/calendar-poster-card-table.webp",
+      "negative": "no text, no border, no calendar grid",
+      "notes": "参考图保持一致性：明确写保持什么、改变什么。角色多图全靠这个。",
+      "tags": "参考图,一致性,发牌员,21点",
+      "title": "红旗袍发牌员 · 参考图一致性",
+      "zh": "参考图保持：同一位红旗袍女歌手、同一张脸、同一件旗袍、同一月份牌画风；改变：换到牌桌发牌场景，手中扑克牌飞起，不要边框和文字"
+    },
+    {
+      "category": "风格",
+      "en": "1930s Shanghai calendar poster illustration style, vintage Chinese advertising art, warm color palette, delicate watercolor texture, decorative border",
+      "image": "images/calendar-poster-singer.webp",
+      "negative": "no text, no border, no calendar grid, no watermark",
+      "notes": "月份牌=1930年代上海广告日历画。一个风格词带整套视觉语言，也带边框/文字/日历格等行李。不懂术语用特征描述：年代+媒介+色彩+线条+构图。",
+      "tags": "民国,上海,月份牌,风格锚点,21点",
+      "title": "民国上海月份牌风格锚点",
+      "zh": "民国上海月份牌插画风，1930年代上海广告插画，暖色调，细腻水彩质感，装饰边框"
+    },
+    {
+      "category": "模板",
+      "en": "[subject with outfit/props/expression], [style], [composition], [lighting], [detail level]",
+      "negative": "",
+      "notes": "地基模板。最容易漏的是风格。",
+      "tags": "基础,模板,五要素",
+      "title": "提示词五要素模板",
+      "zh": "[主体，带服装/道具/表情]，[风格]，[构图]，[光线]，[细节密度]"
+    },
+    {
+      "title": "写实3D",
+      "category": "风格",
+      "zh": "写实3D渲染，真实皮肤质感，物理光照，次表面散射，高精度建模",
+      "en": "photorealistic 3D render, realistic skin texture, physically based lighting, subsurface scattering, high-poly detailed modeling",
+      "negative": "cartoon, anime, illustration, low poly",
+      "notes": "3A向概念/主视觉。坑：光说写实易塑料感，补皮肤/材质/光照词；恐怖谷盯眼神和手。",
+      "tags": "写实,3D,AAA,渲染"
+    },
+    {
+      "title": "风格化卡通",
+      "category": "风格",
+      "zh": "风格化卡通渲染，夸张比例，圆润造型，明快配色，柔和阴影",
+      "en": "stylized cartoon render, exaggerated proportions, rounded shapes, vibrant colors, soft shadows, Pixar-like 3D style",
+      "negative": "photorealistic, gritty, dark horror",
+      "notes": "休闲/Q版。坑：卡通太宽泛，再锚参照系（皮克斯式3D/美式卡通/日系Q版）。",
+      "tags": "卡通,风格化,Q版,休闲"
+    },
+    {
+      "title": "二次元",
+      "category": "风格",
+      "zh": "二次元动漫插画，精致线稿，大眼睛，柔和赛璐璐上色，梦幻光效",
+      "en": "anime illustration, clean line art, large expressive eyes, soft cel shading, dreamy lighting, detailed anime key visual",
+      "negative": "photorealistic, 3D render, western cartoon",
+      "notes": "立绘/卡牌。坑：内部分化大（萌系/少年漫/厚涂日系）再补一词；手和发丝重灾区。",
+      "tags": "二次元,动漫,立绘,卡牌"
+    },
+    {
+      "title": "像素风",
+      "category": "风格",
+      "zh": "像素艺术，16-bit复古游戏画面，清晰像素颗粒，有限调色板，抖动渐变",
+      "en": "pixel art, 16-bit retro game style, crisp pixels, limited color palette, dithering, retro RPG sprite style",
+      "negative": "smooth gradients, photorealistic, blurry, anti-aliased",
+      "notes": "独立/复古RPG。坑：AI易像素滤镜感，指定bit数和调色板限制。",
+      "tags": "像素,复古,独立游戏,16bit"
+    },
+    {
+      "title": "赛博朋克",
+      "category": "风格",
+      "zh": "赛博朋克风，霓虹灯光，雨夜街道，全息广告牌，高科技低生活，青紫配色",
+      "en": "cyberpunk style, neon lights, rainy night street, holographic billboards, high tech low life, teal and magenta color palette",
+      "negative": "medieval, pastoral, bright daylight, clean minimalism",
+      "notes": "科幻都市。坑：霓虹雨夜烂大街，换主色出彩；招牌文字必乱码加no text。",
+      "tags": "赛博朋克,科幻,霓虹,都市"
+    },
+    {
+      "title": "蒸汽朋克",
+      "category": "风格",
+      "zh": "蒸汽朋克风，黄铜齿轮，蒸汽管道，维多利亚时代服饰，复古机械，暖棕色调",
+      "en": "steampunk style, brass gears, steam pipes, Victorian era clothing, retro machinery, warm sepia tones",
+      "negative": "modern electronics, neon, futuristic sci-fi",
+      "notes": "复古机械；与民国同年代可混搭机关术。坑：齿轮易糊，写清位置大小层级。",
+      "tags": "蒸汽朋克,复古,机械,维多利亚"
+    },
+    {
+      "title": "水墨国风",
+      "category": "风格",
+      "zh": "中国水墨画风，写意笔触，留白构图，宣纸质感，淡彩点缀，山水意境",
+      "en": "Chinese ink wash painting style, expressive brushstrokes, negative space composition, rice paper texture, light color accents, shan shui landscape mood",
+      "negative": "photorealistic, neon colors, dense clutter, western oil painting",
+      "notes": "武侠/仙侠。坑：留白明说；人物脸易糊，可工笔人物+写意背景。",
+      "tags": "水墨,国风,武侠,仙侠"
+    },
+    {
+      "title": "暗黑哥特",
+      "category": "风格",
+      "zh": "暗黑哥特风，哥特式建筑，烛光，乌鸦与玫瑰，阴郁氛围，维多利亚丧服美学",
+      "en": "dark gothic style, gothic architecture, candlelight, ravens and roses, melancholic atmosphere, Victorian mourning aesthetic",
+      "negative": "bright cheerful colors, cute, sunny, pastel",
+      "notes": "恐怖/魂系。坑：暗≠看不清，写清光源保轮廓。",
+      "tags": "哥特,暗黑,恐怖,维多利亚"
+    },
+    {
+      "title": "奇幻油画",
+      "category": "风格",
+      "zh": "古典油画风，厚重笔触，戏剧性光影，史诗奇幻场景，博物馆级质感",
+      "en": "classical oil painting style, thick impasto brushstrokes, dramatic chiaroscuro lighting, epic fantasy scene, museum quality",
+      "negative": "flat vector, anime, pixel art, cartoon",
+      "notes": "史诗奇幻/卡牌原画。坑：油画显老，年轻角色补youthful, smooth skin。",
+      "tags": "油画,奇幻,史诗,卡牌原画"
+    },
+    {
+      "title": "低多边形 Low Poly",
+      "category": "风格",
+      "zh": "低多边形风格，几何切面，扁平着色，简约造型，明快配色，等距构图",
+      "en": "low poly art style, geometric facets, flat shading, minimalist shapes, bright colors, isometric composition",
+      "negative": "photorealistic, detailed textures, smooth curves",
+      "notes": "休闲场景/图标。坑：consistent facet size；人物易廉价，场景道具更出效果。",
+      "tags": "low poly,低多边形,简约,休闲"
+    },
+    {
+      "title": "手绘厚涂",
+      "category": "风格",
+      "zh": "手绘厚涂插画，油画般笔触，丰富色彩层次，半写实人物，游戏原画质感",
+      "en": "painterly digital painting, thick brushstrokes, rich color layers, semi-realistic character, game concept art style",
+      "negative": "flat cel shading, line art only, pixel art",
+      "notes": "MOBA/卡牌原画。坑：补rim light+环境光色；别和赛璐璐混写。",
+      "tags": "厚涂,原画,半写实,手绘"
+    },
+    {
+      "title": "扁平矢量",
+      "category": "风格",
+      "zh": "扁平矢量插画，几何造型，无描边，纯色色块，极简构图，现代UI插画风",
+      "en": "flat vector illustration, geometric shapes, no outlines, solid color blocks, minimalist composition, modern UI illustration style",
+      "negative": "photorealistic, gradients, detailed shading, texture",
+      "notes": "UI插画/图标。坑：用色块明度分前后景。",
+      "tags": "扁平,矢量,UI,极简"
+    },
+    {
+      "title": "黏土渲染",
+      "category": "风格",
+      "zh": "黏土渲染风，手工黏土质感，圆润造型，柔和影棚光，微缩模型感，治愈配色",
+      "en": "clay render style, handmade clay texture, rounded shapes, soft studio lighting, miniature diorama look, cozy colors",
+      "negative": "sharp edges, photorealistic skin, gritty",
+      "notes": "治愈/休闲/图标。坑：fingerprint texture才像手捏；微缩靠tilt-shift景深。",
+      "tags": "黏土,治愈,微缩,图标"
+    },
+    {
+      "title": "等距视角 Isometric",
+      "category": "风格",
+      "zh": "等距视角，45度俯视，微缩场景模型，精致细节，游戏地图式构图",
+      "en": "isometric view, 45-degree top-down angle, miniature diorama scene, intricate details, game map composition",
+      "negative": "eye-level view, close-up portrait, fisheye",
+      "notes": "经营/模拟场景。坑：等距是构图词，再叠画风；元素别太多。",
+      "tags": "等距,isometric,场景,经营"
+    },
+    {
+      "title": "虚幻引擎渲染",
+      "category": "风格",
+      "zh": "虚幻引擎5渲染，实时光线追踪，电影级光影，超高细节材质，AAA游戏画面",
+      "en": "Unreal Engine 5 render, real-time ray tracing, cinematic lighting, ultra detailed materials, AAA game graphics, 8K",
+      "negative": "cartoon, flat illustration, low poly, pixel art",
+      "notes": "3A效果图。坑：渲染器锚点不决定画风，与画风词叠用。",
+      "tags": "UE5,虚幻引擎,渲染,AAA"
+    },
+    {
+      "title": "动漫赛璐璐",
+      "category": "风格",
+      "zh": "赛璐璐上色，清晰线稿，两段式阴影，鲜明色彩，90年代动漫风",
+      "en": "cel shading, clean line art, two-tone shadows, vivid colors, 90s anime style, flat color animation look",
+      "negative": "painterly, photorealistic, soft gradients, 3D render",
+      "notes": "番剧感立绘。坑：与厚涂天敌别混写；年代词决定脸型配色。",
+      "tags": "赛璐璐,动漫,线稿,复古"
+    },
+    {
+      "title": "复古街机",
+      "category": "风格",
+      "zh": "复古街机风，80年代街机海报，霓虹网格，铬金属字效感，合成波配色，CRT扫描线",
+      "en": "retro arcade style, 80s arcade poster art, neon grid, chrome lettering aesthetic, synthwave palette, CRT scanlines",
+      "negative": "modern minimalism, muted colors, photorealistic",
+      "notes": "街机/格斗/竞速。坑：与赛博朋克区别在80s年代感；文字后期加。",
+      "tags": "街机,复古,合成波,80年代"
+    },
+    {
+      "title": "恐怖氛围",
+      "category": "风格",
+      "zh": "恐怖氛围，浓雾，惨白月光，扭曲影子，压抑构图，心理恐怖感，低饱和",
+      "en": "horror atmosphere, thick fog, pale moonlight, distorted shadows, oppressive composition, psychological horror, desaturated colors",
+      "negative": "bright, cheerful, cute, vibrant colors",
+      "notes": "恐怖场景/怪物。坑：靠看不清和留白；血腥词易被拒，用氛围词。",
+      "tags": "恐怖,氛围,悬疑,雾"
+    },
+    {
+      "title": "治愈田园",
+      "category": "风格",
+      "zh": "治愈田园风，温暖阳光，田野与小屋，柔和水彩质感，慢生活氛围，清新配色",
+      "en": "cozy pastoral style, warm sunlight, fields and cottages, soft watercolor texture, slow living atmosphere, fresh color palette",
+      "negative": "dark, horror, cyberpunk, gritty urban",
+      "notes": "种田/经营/治愈。坑：暖光+低对比+圆润造型一起写；主体只留一个。",
+      "tags": "治愈,田园,种田,水彩"
+    }
+  ],
+  "exported_at": "2026-12-21",
+  "source": "Muse Space 提示词词库 (ti-shi-ci-ci-ku)"
+}
