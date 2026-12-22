@@ -521,6 +521,23 @@
       "tags": "道具,图标,白底,切图,第1天,21点",
       "favorite": false,
       "images": []
+    },
+    {
+      "title": "动森式治愈卡通 · 兔子农夫",
+      "category": "风格",
+      "zh": "一只兔子农夫，青色夜空，游戏渲染，手绘纹理，黄昏暖光，扁平风格化卡通3D，简单圆润造型，大面积平涂色块，极简细节，哑光表面，柔和粉彩配色，干净不杂乱的构图",
+      "en": "an anthropomorphic rabbit farmer, teal evening sky, game render, hand-painted texture, warm dusk lighting, flat stylized cartoon 3D, simple rounded shapes, large flat color areas, minimal detail, smooth matte surfaces, soft pastel colors, clean uncluttered composition",
+      "negative": "no photorealistic fur, no intricate details, no cinematic lighting, no clutter, no text, no UI",
+      "notes": "2026-12-22 red 选定：游戏截图当风格参考图生成版。纯文字细锚点+负面词可达八九成，参考图锁画风最稳。",
+      "tags": "动森,治愈,卡通3D,参考图,风格锚点",
+      "images": [
+        {
+          "ref": "entry-31",
+          "label": "兔子农夫",
+          "file": "images/animal-crossing-rabbit-farmer.webp"
+        }
+      ]
     }
-  ]
+  ],
+  "exported_at": "2026-12-22 (31 entries)"
 }
