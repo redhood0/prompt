@@ -444,6 +444,83 @@
       "tags": "治愈,田园,种田,水彩",
       "title": "治愈田园",
       "zh": "治愈田园风，温暖阳光，田野与小屋，柔和水彩质感，慢生活氛围，清新配色"
+    },
+    {
+      "category": "模板",
+      "title": "负面提示词排除清单",
+      "zh": "不要：多余手指、畸形手、多人、文字、水印、边框、现代物品、模糊、低清",
+      "en": "no extra fingers, no deformed hands, no extra people, no text, no watermark, no border, no modern objects, no blur, no low resolution",
+      "negative": "extra fingers, deformed hands, extra people, text, watermark, border, modern objects, blurry, low-res",
+      "notes": "第1天大课：负面词不是许愿池，只排除这张图最容易翻车的东西。按四类想：身体（手/脸）、画面垃圾（文字/水印/边框）、时代穿帮（现代物品）、画质（模糊）。月份牌自带边框日历格，民国图必加 no text, no border, no calendar grid。负面词写太多会稀释主体，一般5-9个。",
+      "tags": "基础,负面词,第1天,民国,21点",
+      "favorite": false,
+      "images": []
+    },
+    {
+      "category": "模板",
+      "title": "权重与强调写法",
+      "zh": "把最重要的词放最前面；强调写（红色旗袍：1.3），弱化写（背景人群：0.6）；同一意思不要重复两遍",
+      "en": "put the most important words first; emphasize with (red qipao:1.3), de-emphasize with (background crowd:0.6); do not repeat the same idea twice",
+      "negative": "",
+      "notes": "第1天大课：词序就是权重，越靠前影响越大。括号/数值权重看工具是否支持，不支持时靠前置+具体化。例：想突出飞牌就把 flying playing cards 放句首，而不是末尾堆 dramatic。重复同义词（如性感写两遍）不等于加权，只浪费词位——昨晚练习的坑。权重别超过1.5，容易崩脸崩手。",
+      "tags": "基础,权重,词序,第1天",
+      "favorite": false,
+      "images": []
+    },
+    {
+      "category": "模板",
+      "title": "风格锚点三段式",
+      "zh": "[年代] + [媒介/流派] + [色彩与线条]，例：1930年代上海广告插画，月份牌水彩，暖色调细腻描线",
+      "en": "[era] + [medium/genre] + [color and line], e.g. 1930s Shanghai advertising illustration, calendar poster watercolor, warm palette, delicate linework",
+      "negative": "no text, no border, no calendar grid, no watermark",
+      "notes": "第1天大课（复考昨晚薄弱点）：不知道术语时别硬编，用年代+媒介+色彩线条描述特征，AI照样懂。风格词会带行李（边框/文字/年代物），用负面词卸货。商用边界：学流派年代可以，别直接写在世画师/具体IP名字当卖点。看到好图让AI反推风格词存词库。",
+      "tags": "基础,风格锚点,第1天,月份牌,民国",
+      "favorite": false,
+      "images": []
+    },
+    {
+      "category": "模板",
+      "title": "种子与角色一致性卡",
+      "zh": "固定：同一张脸、发型发色、标志服装、标志道具、画风；只改：[场景/动作/表情]。有种子功能就固定seed，没有就用参考图+固定描述句",
+      "en": "Keep fixed: same face, same hairstyle and hair color, signature outfit, signature prop, same art style; change only: [scene/action/expression]. Fix the seed if supported, otherwise use a reference image plus a fixed description sentence",
+      "negative": "no different face, no outfit change, no style change",
+      "notes": "第1天大课：一致性靠三件套——固定描述句（每张图原样复制，别改一个字）、参考图、种子seed。种子只保证构图相近，不保证是同一个人；脸还是靠参考图。给每个角色建一张角色卡存词库：脸/发/衣/道具/色板。露露的固定句就是红旗袍+红色波浪卷发+扑克牌。",
+      "tags": "基础,一致性,种子,角色卡,第1天",
+      "favorite": false,
+      "images": []
+    },
+    {
+      "category": "角色",
+      "title": "角色概念设计模板",
+      "zh": "[身份]，[剪影特征：高矮胖瘦/标志轮廓]，[服装层次：外套+内搭+配饰]，[识别点：只属于他的道具/颜色]，全身站立，纯色背景，[风格锚点]，角色概念设计图",
+      "en": "[role], [silhouette: build and signature outline], [layered outfit: outerwear + inner layer + accessories], [identifying feature: unique prop/color], full body standing pose, plain background, [style anchor], character concept art",
+      "negative": "no extra people, no cropped feet, no busy background, no text",
+      "notes": "第1天大课：角色先看剪影——涂黑了还能认出是谁才合格。服装分三层写（外/内/饰）才有民国+武侠的混搭感：长衫+西装马甲+怀表链。识别点只留1-2个，多了记不住。例：瘦高侠客，黑长衫卷袖，腰间铜钱剑穗，手指夹牌。全身+纯背景方便后面建模/切图。",
+      "tags": "角色,概念设计,剪影,第1天,民国武侠,21点",
+      "favorite": false,
+      "images": []
+    },
+    {
+      "category": "场景",
+      "title": "民国上海场景概念模板",
+      "zh": "1930年代上海[弄堂/舞厅/茶馆]，[时代细节：石库门、霓虹招牌、黄包车、留声机]，[氛围：雨夜/黄昏/烟雾]，[光线]，无人物或少量剪影，[风格锚点]，场景概念图，广角",
+      "en": "1930s Shanghai [alley/ballroom/teahouse], [period details: shikumen houses, neon signs, rickshaw, gramophone], [mood: rainy night/dusk/haze], [lighting], no people or a few silhouettes, [style anchor], environment concept art, wide shot",
+      "negative": "no modern cars, no smartphones, no modern skyscrapers, no text, no watermark",
+      "notes": "第1天大课：场景靠时代细节立住，3-4个就够（石库门+黄包车+霓虹），堆多了糊。氛围词决定情绪：雨夜=江湖，黄昏=怀旧。招牌文字必乱码，写 no text 后期自己贴。负面词重点防现代穿帮：汽车/手机/玻璃幕墙。",
+      "tags": "场景,民国上海,概念图,第1天,21点",
+      "favorite": false,
+      "images": []
+    },
+    {
+      "category": "道具",
+      "title": "道具图标单体白底模板",
+      "zh": "单个[道具]，居中，纯白背景，无人物无手，[材质：黄铜/乌木/翡翠]，[风格锚点]，游戏道具图标，边缘清晰，45度视角",
+      "en": "a single [prop], centered, plain white background, no people, no hands, [material: brass/ebony/jade], [style anchor], game item icon, clean edges, three-quarter view",
+      "negative": "no hands, no people, no background scene, no shadow clutter, no text",
+      "notes": "第1天大课：道具图的核心是能切图——单体、居中、白底、边缘干净。材质词决定质感（黄铜怀表≠塑料怀表）。一批图标要同风格锚点+同视角+同光线，不然拼一起像杂货铺。例：黄铜怀表、铜钱剑穗、乌木骰盅。",
+      "tags": "道具,图标,白底,切图,第1天,21点",
+      "favorite": false,
+      "images": []
     }
   ]
 }
