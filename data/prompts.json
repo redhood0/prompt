@@ -537,7 +537,73 @@
           "file": "images/animal-crossing-rabbit-farmer.webp"
         }
       ]
+    },
+    {
+      "category": "UI",
+      "title": "UI界面布局层级模板",
+      "zh": "[横屏/竖屏]游戏[界面名]UI设计稿，顶部[状态信息]，中央[核心玩法区]，底部[主操作按钮]，层级清晰，主按钮最醒目，次要信息弱化，留白充足，[风格锚点]，正面平面视角，文字位置留空",
+      "en": "[landscape/portrait] game [screen name] UI design, top bar with [status info], center [core gameplay area], bottom [primary action buttons], clear visual hierarchy, primary button most prominent, secondary info subdued, generous negative space, [style anchor], flat front view, blank label areas",
+      "negative": "no garbled text, no cluttered layout, no perspective distortion, no photorealistic scene, no watermark",
+      "notes": "第2天大课：UI提示词先分地盘再谈好看——顶部状态、中央玩法、底部操作。只留一个最醒目的主按钮，全都醒目等于没重点。AI生成的文字大概率乱码，标签位置留空，文字回引擎里自己排。例：民国牌桌界面顶部筹码/点数，中央牌面，底部要牌/停牌。",
+      "tags": "UI,布局,层级,第2天,21点",
+      "favorite": false,
+      "images": []
+    },
+    {
+      "category": "UI",
+      "title": "UI按钮四状态模板",
+      "zh": "同一个游戏按钮的四种状态并排展示：常态、悬停高亮发光、按下凹陷变暗、禁用灰化半透明，四格大小形状完全一致，[按钮材质与边框]，纯色背景，平面UI素材，文字位置留空",
+      "en": "four states of the same game button in a row: normal, hover highlighted with glow, pressed sunken and darker, disabled grayed out and semi-transparent, identical size and shape in all four, [button material and border], plain background, flat UI asset sheet, blank label area",
+      "negative": "no inconsistent sizes, no different shapes, no garbled text, no background scene, no perspective",
+      "notes": "第2天大课：状态图的核心是只有状态变、其它都不许变——大小形状位置锁死，不然切图后按钮会跳。悬停靠提亮+描边发光，按下靠凹陷+变暗，禁用靠灰化。例：黄铜描边暗红漆面按钮，要牌/停牌共用一套状态。",
+      "tags": "UI,按钮,状态,第2天",
+      "favorite": false,
+      "images": []
+    },
+    {
+      "category": "UI",
+      "title": "UI风格系统模板",
+      "zh": "游戏UI风格系统：[主材质]面板，[边框纹样]描边，[主色+辅色+强调色]配色，[字体气质]标题字，图标统一线宽与圆角，[年代/流派]气质，整套界面元素同源",
+      "en": "game UI style system: [primary material] panels, [border motif] trim, [main + secondary + accent] color palette, [typeface mood] display lettering, consistent icon line weight and corner radius, [era/genre] mood, all interface elements from one visual family",
+      "negative": "no mixed styles, no modern flat app look, no neon sci-fi, no garbled text",
+      "notes": "第2天大课：风格系统=给UI也建一张角色卡——材质、边框、配色、字体气质定死四件套，每张界面图原样复制这句。例：深绿呢面+黄铜回纹边+暗红漆木+民国美术字。配色只给三个角色：底色/辅色/强调色，强调色只用在主按钮和关键数字。",
+      "tags": "UI,风格系统,材质,边框,第2天,民国",
+      "favorite": false,
+      "images": []
+    },
+    {
+      "category": "UI",
+      "title": "卡牌牌面模板",
+      "zh": "单张竖版游戏卡牌正面，正面平视，[牌框材质与纹样]，四角点数位置留空，中央[人物/花色图案]左右对称，[风格锚点]，边缘笔直完整，纯色背景，无手无桌面",
+      "en": "a single vertical game card front, flat front view, [card frame material and motif], blank corner areas for rank and suit, central [character/suit artwork] with left-right symmetry, [style anchor], straight complete edges, plain background, no hands, no table",
+      "negative": "no extra cards, no warped corners, no gibberish text, no hands, no perspective tilt",
+      "notes": "第2天大课：牌面分工——AI画牌框和中央图，点数花色（A/K/♠）回程序里叠加，AI写数字必翻车。中央图案写对称，牌面才稳；牌背单独一张图，别和正面挤一起。例：月份牌式红旗袍人物牌，宣纸底+黄铜回纹框。",
+      "tags": "卡牌,牌面,UI,第2天,21点",
+      "favorite": false,
+      "images": []
+    },
+    {
+      "category": "建模",
+      "title": "文生3D与图生3D输入规范",
+      "zh": "单个[角色/道具]，完整全身或完整单体，[A字站姿，双臂离开身体/单体居中]，轮廓干净，分件清楚，[各部位材质与颜色]，无遮挡，无飘带碎件，纯色背景，均匀光线",
+      "en": "a single [character/prop], complete full body or complete single object, [A-pose with arms away from torso / centered single object], clean silhouette, clearly separated parts, [material and color per part], no occlusion, no floating fragments, plain background, even lighting",
+      "negative": "no multiple subjects, no scene background, no occluded limbs, no transparent parts, no tiny floating details, no dramatic pose",
+      "notes": "第2天大课：喂给3D生成的图和提示词只写结构不写氛围——单体、完整、无遮挡、分件清。3D AI最怕：双手抱物（粘连）、飘带长发遮身体、透明材质、细碎悬空件。图生3D先用昨天白底单体法出输入图；角色用A字站姿方便绑骨。例：乌木骰盅、黄铜怀表、长衫侠客。",
+      "tags": "建模,文生3D,图生3D,输入规范,第2天",
+      "favorite": false,
+      "images": []
+    },
+    {
+      "category": "建模",
+      "title": "三视图建模参考模板",
+      "zh": "同一角色三视图设定图：正面、侧面、背面并排，同一张脸同一套服装同一身高比例，头顶与脚底对齐同一水平线，A字站姿，纯色背景，正交视角无透视，[角色固定描述句]，[风格锚点]",
+      "en": "character turnaround sheet of the same character: front view, side view and back view side by side, same face, same outfit, same proportions, heads and feet aligned on the same horizontal lines, A-pose, plain background, orthographic view with no perspective, [fixed character description], [style anchor]",
+      "negative": "no perspective distortion, no pose change, no outfit change, no different faces, no cropped feet",
+      "notes": "第2天大课：三视图给建模师（或图生3D多图输入）看的，验收就三条：三面是同一个人、身高对齐、服装细节前后对得上。配角色卡固定描述句+参考图一起用。侧面最容易崩（鼻子/发型/衣摆厚度），单独盯。背面别偷懒，披风/发髻/腰间道具都在背面交代。",
+      "tags": "建模,三视图,turnaround,第2天",
+      "favorite": false,
+      "images": []
     }
   ],
-  "exported_at": "2026-12-22 (31 entries)"
+  "exported_at": "2026-12-23 (37 entries)"
 }
