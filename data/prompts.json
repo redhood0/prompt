@@ -20,10 +20,10 @@
       "favorite": true,
       "images": [
         {
+          "file": "images/yuefenpai-singer.webp",
           "kind": "asset",
           "label": "舞台演唱",
-          "ref": "yuefenpai-singer",
-          "file": "images/yuefenpai-singer.webp"
+          "ref": "yuefenpai-singer"
         }
       ],
       "negative": "no text, no border, no calendar grid, no watermark",
@@ -38,10 +38,10 @@
       "favorite": true,
       "images": [
         {
+          "file": "images/yuefenpai-dealer.webp",
           "kind": "asset",
           "label": "牌桌发牌",
-          "ref": "yuefenpai-dealer",
-          "file": "images/yuefenpai-dealer.webp"
+          "ref": "yuefenpai-dealer"
         }
       ],
       "negative": "no text, no border, no calendar grid",
@@ -56,10 +56,10 @@
       "favorite": false,
       "images": [
         {
+          "file": "images/yuefenpai-shanghai-street.webp",
           "kind": "asset",
           "label": "民国上海街景",
-          "ref": "yuefenpai-shanghai-street",
-          "file": "images/yuefenpai-shanghai-street.webp"
+          "ref": "yuefenpai-shanghai-street"
         }
       ],
       "negative": "no text, no border, no calendar grid, no watermark",
@@ -85,10 +85,10 @@
       "favorite": false,
       "images": [
         {
+          "file": "images/style-realistic-3d.webp",
           "kind": "asset",
           "label": "写实3D",
-          "ref": "style-realistic-3d",
-          "file": "images/style-realistic-3d.webp"
+          "ref": "style-realistic-3d"
         }
       ],
       "negative": "cartoon, anime, illustration, low poly",
@@ -103,10 +103,10 @@
       "favorite": false,
       "images": [
         {
+          "file": "images/style-stylized-cartoon.webp",
           "kind": "asset",
           "label": "风格化卡通",
-          "ref": "style-stylized-cartoon",
-          "file": "images/style-stylized-cartoon.webp"
+          "ref": "style-stylized-cartoon"
         }
       ],
       "negative": "photorealistic, gritty, dark horror",
@@ -121,16 +121,16 @@
       "favorite": false,
       "images": [
         {
+          "file": "images/style-anime.webp",
           "kind": "asset",
           "label": "精致立绘",
-          "ref": "style-anime",
-          "file": "images/style-anime.webp"
+          "ref": "style-anime"
         },
         {
+          "file": "images/style-anime-moe.webp",
           "kind": "asset",
           "label": "萌系Q版",
-          "ref": "style-anime-moe",
-          "file": "images/style-anime-moe.webp"
+          "ref": "style-anime-moe"
         }
       ],
       "negative": "photorealistic, 3D render, western cartoon",
@@ -145,16 +145,16 @@
       "favorite": false,
       "images": [
         {
+          "file": "images/style-pixel-16bit.webp",
           "kind": "asset",
           "label": "16-bit",
-          "ref": "style-pixel-16bit",
-          "file": "images/style-pixel-16bit.webp"
+          "ref": "style-pixel-16bit"
         },
         {
+          "file": "images/style-pixel-8bit.webp",
           "kind": "asset",
           "label": "8-bit",
-          "ref": "style-pixel-8bit",
-          "file": "images/style-pixel-8bit.webp"
+          "ref": "style-pixel-8bit"
         }
       ],
       "negative": "smooth gradients, photorealistic, blurry, anti-aliased",
@@ -169,16 +169,16 @@
       "favorite": false,
       "images": [
         {
+          "file": "images/style-cyberpunk.webp",
           "kind": "asset",
           "label": "青紫霓虹",
-          "ref": "style-cyberpunk",
-          "file": "images/style-cyberpunk.webp"
+          "ref": "style-cyberpunk"
         },
         {
+          "file": "images/style-cyberpunk-red.webp",
           "kind": "asset",
           "label": "全红霓虹",
-          "ref": "style-cyberpunk-red",
-          "file": "images/style-cyberpunk-red.webp"
+          "ref": "style-cyberpunk-red"
         }
       ],
       "negative": "medieval, pastoral, bright daylight, clean minimalism",
@@ -193,10 +193,10 @@
       "favorite": false,
       "images": [
         {
+          "file": "images/style-steampunk.webp",
           "kind": "asset",
           "label": "蒸汽朋克",
-          "ref": "style-steampunk",
-          "file": "images/style-steampunk.webp"
+          "ref": "style-steampunk"
         }
       ],
       "negative": "modern electronics, neon, futuristic sci-fi",
@@ -211,16 +211,16 @@
       "favorite": false,
       "images": [
         {
+          "file": "images/style-ink-wash.webp",
           "kind": "asset",
           "label": "写意水墨",
-          "ref": "style-ink-wash",
-          "file": "images/style-ink-wash.webp"
+          "ref": "style-ink-wash"
         },
         {
+          "file": "images/style-ink-gongbi.webp",
           "kind": "asset",
           "label": "工笔",
-          "ref": "style-ink-gongbi",
-          "file": "images/style-ink-gongbi.webp"
+          "ref": "style-ink-gongbi"
         }
       ],
       "negative": "photorealistic, neon colors, dense clutter, western oil painting",
@@ -235,10 +235,10 @@
       "favorite": false,
       "images": [
         {
+          "file": "images/style-dark-gothic.webp",
           "kind": "asset",
           "label": "暗黑哥特",
-          "ref": "style-dark-gothic",
-          "file": "images/style-dark-gothic.webp"
+          "ref": "style-dark-gothic"
         }
       ],
       "negative": "bright cheerful colors, cute, sunny, pastel",
@@ -253,10 +253,10 @@
       "favorite": false,
       "images": [
         {
+          "file": "images/style-oil-painting.webp",
           "kind": "asset",
           "label": "奇幻油画",
-          "ref": "style-oil-painting",
-          "file": "images/style-oil-painting.webp"
+          "ref": "style-oil-painting"
         }
       ],
       "negative": "flat vector, anime, pixel art, cartoon",
@@ -271,10 +271,10 @@
       "favorite": false,
       "images": [
         {
+          "file": "images/style-low-poly.webp",
           "kind": "asset",
           "label": "低多边形",
-          "ref": "style-low-poly",
-          "file": "images/style-low-poly.webp"
+          "ref": "style-low-poly"
         }
       ],
       "negative": "photorealistic, detailed textures, smooth curves",
@@ -289,10 +289,10 @@
       "favorite": false,
       "images": [
         {
+          "file": "images/style-painterly.webp",
           "kind": "asset",
           "label": "手绘厚涂",
-          "ref": "style-painterly",
-          "file": "images/style-painterly.webp"
+          "ref": "style-painterly"
         }
       ],
       "negative": "flat cel shading, line art only, pixel art",
@@ -307,10 +307,10 @@
       "favorite": false,
       "images": [
         {
+          "file": "images/style-flat-vector.webp",
           "kind": "asset",
           "label": "扁平矢量",
-          "ref": "style-flat-vector",
-          "file": "images/style-flat-vector.webp"
+          "ref": "style-flat-vector"
         }
       ],
       "negative": "photorealistic, gradients, detailed shading, texture",
@@ -325,10 +325,10 @@
       "favorite": false,
       "images": [
         {
+          "file": "images/style-clay.webp",
           "kind": "asset",
           "label": "黏土渲染",
-          "ref": "style-clay",
-          "file": "images/style-clay.webp"
+          "ref": "style-clay"
         }
       ],
       "negative": "sharp edges, photorealistic skin, gritty",
@@ -343,10 +343,10 @@
       "favorite": false,
       "images": [
         {
+          "file": "images/style-isometric.webp",
           "kind": "asset",
           "label": "等距茶馆",
-          "ref": "style-isometric",
-          "file": "images/style-isometric.webp"
+          "ref": "style-isometric"
         }
       ],
       "negative": "eye-level view, close-up portrait, fisheye",
@@ -361,10 +361,10 @@
       "favorite": false,
       "images": [
         {
+          "file": "images/style-unreal-engine.webp",
           "kind": "asset",
           "label": "UE5渲染",
-          "ref": "style-unreal-engine",
-          "file": "images/style-unreal-engine.webp"
+          "ref": "style-unreal-engine"
         }
       ],
       "negative": "cartoon, flat illustration, low poly, pixel art",
@@ -379,10 +379,10 @@
       "favorite": false,
       "images": [
         {
+          "file": "images/style-cel-shading.webp",
           "kind": "asset",
           "label": "赛璐璐",
-          "ref": "style-cel-shading",
-          "file": "images/style-cel-shading.webp"
+          "ref": "style-cel-shading"
         }
       ],
       "negative": "painterly, photorealistic, soft gradients, 3D render",
@@ -397,10 +397,10 @@
       "favorite": false,
       "images": [
         {
+          "file": "images/style-retro-arcade.webp",
           "kind": "asset",
           "label": "复古街机",
-          "ref": "style-retro-arcade",
-          "file": "images/style-retro-arcade.webp"
+          "ref": "style-retro-arcade"
         }
       ],
       "negative": "modern minimalism, muted colors, photorealistic",
@@ -415,10 +415,10 @@
       "favorite": false,
       "images": [
         {
+          "file": "images/style-horror.webp",
           "kind": "asset",
           "label": "恐怖氛围",
-          "ref": "style-horror",
-          "file": "images/style-horror.webp"
+          "ref": "style-horror"
         }
       ],
       "negative": "bright, cheerful, cute, vibrant colors",
@@ -433,10 +433,10 @@
       "favorite": false,
       "images": [
         {
+          "file": "images/style-pastoral.webp",
           "kind": "asset",
           "label": "治愈田园",
-          "ref": "style-pastoral",
-          "file": "images/style-pastoral.webp"
+          "ref": "style-pastoral"
         }
       ],
       "negative": "dark, horror, cyberpunk, gritty urban",
@@ -447,229 +447,502 @@
     },
     {
       "category": "模板",
-      "title": "负面提示词排除清单",
-      "zh": "不要：多余手指、畸形手、多人、文字、水印、边框、现代物品、模糊、低清",
       "en": "no extra fingers, no deformed hands, no extra people, no text, no watermark, no border, no modern objects, no blur, no low resolution",
+      "favorite": false,
+      "images": [],
       "negative": "extra fingers, deformed hands, extra people, text, watermark, border, modern objects, blurry, low-res",
       "notes": "第1天大课：负面词不是许愿池，只排除这张图最容易翻车的东西。按四类想：身体（手/脸）、画面垃圾（文字/水印/边框）、时代穿帮（现代物品）、画质（模糊）。月份牌自带边框日历格，民国图必加 no text, no border, no calendar grid。负面词写太多会稀释主体，一般5-9个。",
       "tags": "基础,负面词,第1天,民国,21点",
-      "favorite": false,
-      "images": []
+      "title": "负面提示词排除清单",
+      "zh": "不要：多余手指、畸形手、多人、文字、水印、边框、现代物品、模糊、低清"
     },
     {
       "category": "模板",
-      "title": "权重与强调写法",
-      "zh": "把最重要的词放最前面；强调写（红色旗袍：1.3），弱化写（背景人群：0.6）；同一意思不要重复两遍",
       "en": "put the most important words first; emphasize with (red qipao:1.3), de-emphasize with (background crowd:0.6); do not repeat the same idea twice",
+      "favorite": false,
+      "images": [],
       "negative": "",
       "notes": "第1天大课：词序就是权重，越靠前影响越大。括号/数值权重看工具是否支持，不支持时靠前置+具体化。例：想突出飞牌就把 flying playing cards 放句首，而不是末尾堆 dramatic。重复同义词（如性感写两遍）不等于加权，只浪费词位——昨晚练习的坑。权重别超过1.5，容易崩脸崩手。",
       "tags": "基础,权重,词序,第1天",
-      "favorite": false,
-      "images": []
+      "title": "权重与强调写法",
+      "zh": "把最重要的词放最前面；强调写（红色旗袍：1.3），弱化写（背景人群：0.6）；同一意思不要重复两遍"
     },
     {
       "category": "模板",
-      "title": "风格锚点三段式",
-      "zh": "[年代] + [媒介/流派] + [色彩与线条]，例：1930年代上海广告插画，月份牌水彩，暖色调细腻描线",
       "en": "[era] + [medium/genre] + [color and line], e.g. 1930s Shanghai advertising illustration, calendar poster watercolor, warm palette, delicate linework",
+      "favorite": false,
+      "images": [],
       "negative": "no text, no border, no calendar grid, no watermark",
       "notes": "第1天大课（复考昨晚薄弱点）：不知道术语时别硬编，用年代+媒介+色彩线条描述特征，AI照样懂。风格词会带行李（边框/文字/年代物），用负面词卸货。商用边界：学流派年代可以，别直接写在世画师/具体IP名字当卖点。看到好图让AI反推风格词存词库。",
       "tags": "基础,风格锚点,第1天,月份牌,民国",
-      "favorite": false,
-      "images": []
+      "title": "风格锚点三段式",
+      "zh": "[年代] + [媒介/流派] + [色彩与线条]，例：1930年代上海广告插画，月份牌水彩，暖色调细腻描线"
     },
     {
       "category": "模板",
-      "title": "种子与角色一致性卡",
-      "zh": "固定：同一张脸、发型发色、标志服装、标志道具、画风；只改：[场景/动作/表情]。有种子功能就固定seed，没有就用参考图+固定描述句",
       "en": "Keep fixed: same face, same hairstyle and hair color, signature outfit, signature prop, same art style; change only: [scene/action/expression]. Fix the seed if supported, otherwise use a reference image plus a fixed description sentence",
+      "favorite": false,
+      "images": [],
       "negative": "no different face, no outfit change, no style change",
       "notes": "第1天大课：一致性靠三件套——固定描述句（每张图原样复制，别改一个字）、参考图、种子seed。种子只保证构图相近，不保证是同一个人；脸还是靠参考图。给每个角色建一张角色卡存词库：脸/发/衣/道具/色板。露露的固定句就是红旗袍+红色波浪卷发+扑克牌。",
       "tags": "基础,一致性,种子,角色卡,第1天",
-      "favorite": false,
-      "images": []
+      "title": "种子与角色一致性卡",
+      "zh": "固定：同一张脸、发型发色、标志服装、标志道具、画风；只改：[场景/动作/表情]。有种子功能就固定seed，没有就用参考图+固定描述句"
     },
     {
       "category": "角色",
-      "title": "角色概念设计模板",
-      "zh": "[身份]，[剪影特征：高矮胖瘦/标志轮廓]，[服装层次：外套+内搭+配饰]，[识别点：只属于他的道具/颜色]，全身站立，纯色背景，[风格锚点]，角色概念设计图",
       "en": "[role], [silhouette: build and signature outline], [layered outfit: outerwear + inner layer + accessories], [identifying feature: unique prop/color], full body standing pose, plain background, [style anchor], character concept art",
+      "favorite": false,
+      "images": [],
       "negative": "no extra people, no cropped feet, no busy background, no text",
       "notes": "第1天大课：角色先看剪影——涂黑了还能认出是谁才合格。服装分三层写（外/内/饰）才有民国+武侠的混搭感：长衫+西装马甲+怀表链。识别点只留1-2个，多了记不住。例：瘦高侠客，黑长衫卷袖，腰间铜钱剑穗，手指夹牌。全身+纯背景方便后面建模/切图。",
       "tags": "角色,概念设计,剪影,第1天,民国武侠,21点",
-      "favorite": false,
-      "images": []
+      "title": "角色概念设计模板",
+      "zh": "[身份]，[剪影特征：高矮胖瘦/标志轮廓]，[服装层次：外套+内搭+配饰]，[识别点：只属于他的道具/颜色]，全身站立，纯色背景，[风格锚点]，角色概念设计图"
     },
     {
       "category": "场景",
-      "title": "民国上海场景概念模板",
-      "zh": "1930年代上海[弄堂/舞厅/茶馆]，[时代细节：石库门、霓虹招牌、黄包车、留声机]，[氛围：雨夜/黄昏/烟雾]，[光线]，无人物或少量剪影，[风格锚点]，场景概念图，广角",
       "en": "1930s Shanghai [alley/ballroom/teahouse], [period details: shikumen houses, neon signs, rickshaw, gramophone], [mood: rainy night/dusk/haze], [lighting], no people or a few silhouettes, [style anchor], environment concept art, wide shot",
+      "favorite": false,
+      "images": [],
       "negative": "no modern cars, no smartphones, no modern skyscrapers, no text, no watermark",
       "notes": "第1天大课：场景靠时代细节立住，3-4个就够（石库门+黄包车+霓虹），堆多了糊。氛围词决定情绪：雨夜=江湖，黄昏=怀旧。招牌文字必乱码，写 no text 后期自己贴。负面词重点防现代穿帮：汽车/手机/玻璃幕墙。",
       "tags": "场景,民国上海,概念图,第1天,21点",
-      "favorite": false,
-      "images": []
+      "title": "民国上海场景概念模板",
+      "zh": "1930年代上海[弄堂/舞厅/茶馆]，[时代细节：石库门、霓虹招牌、黄包车、留声机]，[氛围：雨夜/黄昏/烟雾]，[光线]，无人物或少量剪影，[风格锚点]，场景概念图，广角"
     },
     {
       "category": "道具",
-      "title": "道具图标单体白底模板",
-      "zh": "单个[道具]，居中，纯白背景，无人物无手，[材质：黄铜/乌木/翡翠]，[风格锚点]，游戏道具图标，边缘清晰，45度视角",
       "en": "a single [prop], centered, plain white background, no people, no hands, [material: brass/ebony/jade], [style anchor], game item icon, clean edges, three-quarter view",
+      "favorite": false,
+      "images": [],
       "negative": "no hands, no people, no background scene, no shadow clutter, no text",
       "notes": "第1天大课：道具图的核心是能切图——单体、居中、白底、边缘干净。材质词决定质感（黄铜怀表≠塑料怀表）。一批图标要同风格锚点+同视角+同光线，不然拼一起像杂货铺。例：黄铜怀表、铜钱剑穗、乌木骰盅。",
       "tags": "道具,图标,白底,切图,第1天,21点",
-      "favorite": false,
-      "images": []
+      "title": "道具图标单体白底模板",
+      "zh": "单个[道具]，居中，纯白背景，无人物无手，[材质：黄铜/乌木/翡翠]，[风格锚点]，游戏道具图标，边缘清晰，45度视角"
     },
     {
-      "title": "动森式治愈卡通 · 兔子农夫",
       "category": "风格",
-      "zh": "一只兔子农夫，青色夜空，游戏渲染，手绘纹理，黄昏暖光，扁平风格化卡通3D，简单圆润造型，大面积平涂色块，极简细节，哑光表面，柔和粉彩配色，干净不杂乱的构图",
       "en": "an anthropomorphic rabbit farmer, teal evening sky, game render, hand-painted texture, warm dusk lighting, flat stylized cartoon 3D, simple rounded shapes, large flat color areas, minimal detail, smooth matte surfaces, soft pastel colors, clean uncluttered composition",
-      "negative": "no photorealistic fur, no intricate details, no cinematic lighting, no clutter, no text, no UI",
-      "notes": "2026-12-22 red 选定：游戏截图当风格参考图生成版。纯文字细锚点+负面词可达八九成，参考图锁画风最稳。",
-      "tags": "动森,治愈,卡通3D,参考图,风格锚点",
+      "favorite": false,
       "images": [
         {
-          "ref": "entry-31",
+          "file": "images/animal-crossing-rabbit-farmer.webp",
           "label": "兔子农夫",
-          "file": "images/animal-crossing-rabbit-farmer.webp"
+          "ref": "entry-31"
         }
-      ]
+      ],
+      "negative": "no photorealistic fur, no intricate details, no cinematic lighting, no clutter, no text, no UI",
+      "notes": "2026-12-22 red 选定的版本：用游戏截图当风格参考图生成，最贴近原图。纯文字版迭代三轮也能到八九成（细锚点+负面词堵跑偏），但参考图锁画风最稳。坑：只写「风格化卡通3D」AI 会往皮克斯精细渲染跑，必须补 flat/minimal detail/clean composition 并用负面词堵。",
+      "tags": "动森,治愈,卡通3D,参考图,风格锚点",
+      "title": "动森式治愈卡通 · 兔子农夫",
+      "zh": "一只兔子农夫，青色夜空，游戏渲染，手绘纹理，黄昏暖光，扁平风格化卡通3D，简单圆润造型，大面积平涂色块，极简细节，哑光表面，柔和粉彩配色，干净不杂乱的构图"
     },
     {
       "category": "UI",
-      "title": "UI界面布局层级模板",
-      "zh": "[横屏/竖屏]游戏[界面名]UI设计稿，顶部[状态信息]，中央[核心玩法区]，底部[主操作按钮]，层级清晰，主按钮最醒目，次要信息弱化，留白充足，[风格锚点]，正面平面视角，文字位置留空",
       "en": "[landscape/portrait] game [screen name] UI design, top bar with [status info], center [core gameplay area], bottom [primary action buttons], clear visual hierarchy, primary button most prominent, secondary info subdued, generous negative space, [style anchor], flat front view, blank label areas",
+      "favorite": false,
+      "images": [],
       "negative": "no garbled text, no cluttered layout, no perspective distortion, no photorealistic scene, no watermark",
       "notes": "第2天大课：UI提示词先分地盘再谈好看——顶部状态、中央玩法、底部操作。只留一个最醒目的主按钮，全都醒目等于没重点。AI生成的文字大概率乱码，标签位置留空，文字回引擎里自己排。例：民国牌桌界面顶部筹码/点数，中央牌面，底部要牌/停牌。",
       "tags": "UI,布局,层级,第2天,21点",
-      "favorite": false,
-      "images": []
+      "title": "UI界面布局层级模板",
+      "zh": "[横屏/竖屏]游戏[界面名]UI设计稿，顶部[状态信息]，中央[核心玩法区]，底部[主操作按钮]，层级清晰，主按钮最醒目，次要信息弱化，留白充足，[风格锚点]，正面平面视角，文字位置留空"
     },
     {
       "category": "UI",
-      "title": "UI按钮四状态模板",
-      "zh": "同一个游戏按钮的四种状态并排展示：常态、悬停高亮发光、按下凹陷变暗、禁用灰化半透明，四格大小形状完全一致，[按钮材质与边框]，纯色背景，平面UI素材，文字位置留空",
       "en": "four states of the same game button in a row: normal, hover highlighted with glow, pressed sunken and darker, disabled grayed out and semi-transparent, identical size and shape in all four, [button material and border], plain background, flat UI asset sheet, blank label area",
+      "favorite": false,
+      "images": [],
       "negative": "no inconsistent sizes, no different shapes, no garbled text, no background scene, no perspective",
       "notes": "第2天大课：状态图的核心是只有状态变、其它都不许变——大小形状位置锁死，不然切图后按钮会跳。悬停靠提亮+描边发光，按下靠凹陷+变暗，禁用靠灰化。例：黄铜描边暗红漆面按钮，要牌/停牌共用一套状态。",
       "tags": "UI,按钮,状态,第2天",
-      "favorite": false,
-      "images": []
+      "title": "UI按钮四状态模板",
+      "zh": "同一个游戏按钮的四种状态并排展示：常态、悬停高亮发光、按下凹陷变暗、禁用灰化半透明，四格大小形状完全一致，[按钮材质与边框]，纯色背景，平面UI素材，文字位置留空"
     },
     {
       "category": "UI",
-      "title": "UI风格系统模板",
-      "zh": "游戏UI风格系统：[主材质]面板，[边框纹样]描边，[主色+辅色+强调色]配色，[字体气质]标题字，图标统一线宽与圆角，[年代/流派]气质，整套界面元素同源",
       "en": "game UI style system: [primary material] panels, [border motif] trim, [main + secondary + accent] color palette, [typeface mood] display lettering, consistent icon line weight and corner radius, [era/genre] mood, all interface elements from one visual family",
+      "favorite": false,
+      "images": [],
       "negative": "no mixed styles, no modern flat app look, no neon sci-fi, no garbled text",
       "notes": "第2天大课：风格系统=给UI也建一张角色卡——材质、边框、配色、字体气质定死四件套，每张界面图原样复制这句。例：深绿呢面+黄铜回纹边+暗红漆木+民国美术字。配色只给三个角色：底色/辅色/强调色，强调色只用在主按钮和关键数字。",
       "tags": "UI,风格系统,材质,边框,第2天,民国",
-      "favorite": false,
-      "images": []
+      "title": "UI风格系统模板",
+      "zh": "游戏UI风格系统：[主材质]面板，[边框纹样]描边，[主色+辅色+强调色]配色，[字体气质]标题字，图标统一线宽与圆角，[年代/流派]气质，整套界面元素同源"
     },
     {
       "category": "UI",
-      "title": "卡牌牌面模板",
-      "zh": "单张竖版游戏卡牌正面，正面平视，[牌框材质与纹样]，四角点数位置留空，中央[人物/花色图案]左右对称，[风格锚点]，边缘笔直完整，纯色背景，无手无桌面",
       "en": "a single vertical game card front, flat front view, [card frame material and motif], blank corner areas for rank and suit, central [character/suit artwork] with left-right symmetry, [style anchor], straight complete edges, plain background, no hands, no table",
+      "favorite": false,
+      "images": [],
       "negative": "no extra cards, no warped corners, no gibberish text, no hands, no perspective tilt",
       "notes": "第2天大课：牌面分工——AI画牌框和中央图，点数花色（A/K/♠）回程序里叠加，AI写数字必翻车。中央图案写对称，牌面才稳；牌背单独一张图，别和正面挤一起。例：月份牌式红旗袍人物牌，宣纸底+黄铜回纹框。",
       "tags": "卡牌,牌面,UI,第2天,21点",
-      "favorite": false,
-      "images": []
+      "title": "卡牌牌面模板",
+      "zh": "单张竖版游戏卡牌正面，正面平视，[牌框材质与纹样]，四角点数位置留空，中央[人物/花色图案]左右对称，[风格锚点]，边缘笔直完整，纯色背景，无手无桌面"
     },
     {
       "category": "建模",
-      "title": "文生3D与图生3D输入规范",
-      "zh": "单个[角色/道具]，完整全身或完整单体，[A字站姿，双臂离开身体/单体居中]，轮廓干净，分件清楚，[各部位材质与颜色]，无遮挡，无飘带碎件，纯色背景，均匀光线",
       "en": "a single [character/prop], complete full body or complete single object, [A-pose with arms away from torso / centered single object], clean silhouette, clearly separated parts, [material and color per part], no occlusion, no floating fragments, plain background, even lighting",
+      "favorite": false,
+      "images": [],
       "negative": "no multiple subjects, no scene background, no occluded limbs, no transparent parts, no tiny floating details, no dramatic pose",
       "notes": "第2天大课：喂给3D生成的图和提示词只写结构不写氛围——单体、完整、无遮挡、分件清。3D AI最怕：双手抱物（粘连）、飘带长发遮身体、透明材质、细碎悬空件。图生3D先用昨天白底单体法出输入图；角色用A字站姿方便绑骨。例：乌木骰盅、黄铜怀表、长衫侠客。",
       "tags": "建模,文生3D,图生3D,输入规范,第2天",
-      "favorite": false,
-      "images": []
+      "title": "文生3D与图生3D输入规范",
+      "zh": "单个[角色/道具]，完整全身或完整单体，[A字站姿，双臂离开身体/单体居中]，轮廓干净，分件清楚，[各部位材质与颜色]，无遮挡，无飘带碎件，纯色背景，均匀光线"
     },
     {
       "category": "建模",
-      "title": "三视图建模参考模板",
-      "zh": "同一角色三视图设定图：正面、侧面、背面并排，同一张脸同一套服装同一身高比例，头顶与脚底对齐同一水平线，A字站姿，纯色背景，正交视角无透视，[角色固定描述句]，[风格锚点]",
       "en": "character turnaround sheet of the same character: front view, side view and back view side by side, same face, same outfit, same proportions, heads and feet aligned on the same horizontal lines, A-pose, plain background, orthographic view with no perspective, [fixed character description], [style anchor]",
+      "favorite": false,
+      "images": [],
       "negative": "no perspective distortion, no pose change, no outfit change, no different faces, no cropped feet",
       "notes": "第2天大课：三视图给建模师（或图生3D多图输入）看的，验收就三条：三面是同一个人、身高对齐、服装细节前后对得上。配角色卡固定描述句+参考图一起用。侧面最容易崩（鼻子/发型/衣摆厚度），单独盯。背面别偷懒，披风/发髻/腰间道具都在背面交代。",
       "tags": "建模,三视图,turnaround,第2天",
-      "favorite": false,
-      "images": []
+      "title": "三视图建模参考模板",
+      "zh": "同一角色三视图设定图：正面、侧面、背面并排，同一张脸同一套服装同一身高比例，头顶与脚底对齐同一水平线，A字站姿，纯色背景，正交视角无透视，[角色固定描述句]，[风格锚点]"
     },
     {
       "category": "材质",
-      "title": "PBR材质四问模板",
-      "zh": "[物体/部位]的PBR材质：底色[颜色与图案]，粗糙度[哑光/半光/高光，磨损处更亮]，金属度[金属/非金属]，表面凹凸[划痕/织纹/雕刻/锈斑]，[新旧程度：氧化、包浆、积灰]，材质平铺预览，均匀中性光",
       "en": "PBR material for [object/part]: albedo [base color and pattern], roughness [matte/semi-gloss/glossy, polished on worn edges], metallic [metal/non-metal], normal detail [scratches, fabric weave, engraving, rust spots], [age: oxidation, patina, dust], flat material preview, even neutral lighting",
+      "favorite": false,
+      "images": [],
       "negative": "no baked shadows, no baked highlights, no scene background, no perspective, no text",
       "notes": "第3天大课：PBR别只写「黄铜质感」，按四问拆——底色albedo管颜色、粗糙度roughness管反光糊不糊、金属度metallic管是不是金属、法线normal管凹凸细节。例：黄铜怀表=暗金底色+边缘磨亮+金属+细划痕+氧化包浆；长衫=深青底色+高粗糙哑光+非金属+棉布织纹。最大坑：把阴影高光烘进底色图，换个光照就穿帮，所以写均匀中性光、no baked shadows。",
       "tags": "材质,PBR,roughness,第3天,民国,21点",
-      "favorite": false,
-      "images": []
+      "title": "PBR材质四问模板",
+      "zh": "[物体/部位]的PBR材质：底色[颜色与图案]，粗糙度[哑光/半光/高光，磨损处更亮]，金属度[金属/非金属]，表面凹凸[划痕/织纹/雕刻/锈斑]，[新旧程度：氧化、包浆、积灰]，材质平铺预览，均匀中性光"
     },
     {
       "category": "材质",
-      "title": "无缝贴图与手绘纹理模板",
-      "zh": "[材质/图案]无缝平铺贴图，正面平铺满幅，图案均匀分布可四方连续，[手绘笔触/写实细节]，[主色+辅色]，均匀光照无阴影，游戏纹理素材",
       "en": "seamless tileable texture of [material/pattern], flat top-down full-frame, evenly distributed pattern, tileable on all four sides, [hand-painted brushstrokes/realistic detail], [main + accent colors], even lighting with no shadows, game texture asset",
+      "favorite": false,
+      "images": [],
       "negative": "no seams, no borders, no vignette, no shadows, no perspective, no single centered object, no text",
       "notes": "第3天大课：贴图和概念图是反的——不要主体、不要构图、不要光影，只要能四方平铺的一块皮。例：牌桌深绿呢面、石库门青砖墙、旗袍暗纹锦缎、宣纸纹。验收法：把图2x2拼起来看接缝，接缝明显就让AI重做或后期偏移修边。手绘风游戏统一加 hand-painted，别一张写实一张手绘拼一起。",
       "tags": "材质,贴图,无缝,平铺,第3天,民国",
-      "favorite": false,
-      "images": []
+      "title": "无缝贴图与手绘纹理模板",
+      "zh": "[材质/图案]无缝平铺贴图，正面平铺满幅，图案均匀分布可四方连续，[手绘笔触/写实细节]，[主色+辅色]，均匀光照无阴影，游戏纹理素材"
     },
     {
       "category": "渲染",
-      "title": "光照与渲染氛围模板",
-      "zh": "[场景/角色]，主光[方向+色温：左侧暖黄台灯/窗外冷月光]，辅光[弱环境光颜色]，轮廓光[勾边颜色]，[体积光/烟雾/浮尘]，明暗对比[强/柔]，[风格锚点]，游戏渲染效果图",
       "en": "[scene/character], key light [direction and color temperature: warm desk lamp from the left / cold moonlight through window], soft fill light [ambient color], rim light [edge color], [volumetric light, haze, floating dust], [strong/soft] chiaroscuro contrast, [style anchor], game render",
+      "favorite": false,
+      "images": [],
       "negative": "no flat lighting, no overexposed whites, no muddy shadows, no modern light sources",
       "notes": "第3天大课：光照三件套——主光定方向和情绪，辅光别让暗部死黑，轮廓光把人从背景里抠出来。冷暖对撞最出民国夜戏：屋里暖黄油灯+窗外青蓝月光。HDRI是给3D场景的环境光贴图，写提示词时等价于「环境光颜色+方向」，概念图阶段写清三光就够。体积光/浮尘是氛围作弊器，但别滥用，糊主体。",
       "tags": "渲染,光照,三点布光,氛围,第3天,民国",
-      "favorite": false,
-      "images": []
+      "title": "光照与渲染氛围模板",
+      "zh": "[场景/角色]，主光[方向+色温：左侧暖黄台灯/窗外冷月光]，辅光[弱环境光颜色]，轮廓光[勾边颜色]，[体积光/烟雾/浮尘]，明暗对比[强/柔]，[风格锚点]，游戏渲染效果图"
     },
     {
       "category": "渲染",
-      "title": "Shader提问模板",
-      "zh": "引擎[UE5/Unity版本]，目标效果[一句话：扑克牌边缘金色流光]，用在[材质/后期/粒子]上，输入[贴图/参数]，可调参数[颜色、速度、强度]，性能预算[移动端/PC，目标帧率]，请给完整代码+每段注释+接线/节点说明+验收方法：怎么调参数验证效果",
       "en": "Engine [UE5/Unity version], goal effect [one line: golden light flowing along card edges], applied to [material/post-process/particles], inputs [textures/parameters], tunable parameters [color, speed, intensity], performance budget [mobile/PC, target FPS], give complete code with comments, wiring/node setup, and how to verify by tweaking parameters",
+      "favorite": false,
+      "images": [],
       "negative": "",
       "notes": "第3天大课：让AI写Shader和让它画图一个道理——别只说「做个好看的发光」，要给引擎版本、效果一句话、挂在哪、可调参数、性能预算。例：爆牌时牌面红光呼吸、赢牌金边流光、内力拖尾。验收要写进提问：参数拉满拉零分别该看到什么，不然拿到代码也不知道对不对。报错时把完整报错+引擎版本贴回去，别只说「运行不了」。",
       "tags": "渲染,Shader,UE5,Unity,第3天,代码",
-      "favorite": false,
-      "images": []
+      "title": "Shader提问模板",
+      "zh": "引擎[UE5/Unity版本]，目标效果[一句话：扑克牌边缘金色流光]，用在[材质/后期/粒子]上，输入[贴图/参数]，可调参数[颜色、速度、强度]，性能预算[移动端/PC，目标帧率]，请给完整代码+每段注释+接线/节点说明+验收方法：怎么调参数验证效果"
     },
     {
       "category": "动态",
-      "title": "动画关键帧与夸张表演模板",
-      "zh": "[角色固定描述]，动作[一句话]，关键帧序列：起势[蓄力姿态]→爆发[最大幅度姿态，身体反应写具体]→收势[定格]，夸张比例与透视，速度线/残影，[风格锚点]，动作设定图",
       "en": "[fixed character description], action [one line], keyframe sequence: anticipation [wind-up pose] -> impact [maximum pose with concrete body reactions] -> follow-through [held final pose], exaggerated proportions and foreshortening, speed lines and motion smear, [style anchor], animation keyframe sheet",
+      "favorite": false,
+      "images": [],
       "negative": "no stiff pose, no identical frames, no extra limbs, no deformed hands, no text",
       "notes": "第3天大课：动画提示词写三拍——起势蓄力、爆发最大、收势定格，缺起势动作就没力。情绪继续具象化（复考开司那课）：别写「很紧张」，写汗珠、瞪眼、手指发抖。red要的高冲击力靠夸张：前倾透视、手放大、衣摆飞起。例：侠客甩牌三连帧、爆牌后仰、赢牌拍桌。给AI视频/逐帧工具时同理，先锁角色卡再写动作。",
       "tags": "动态,动画,关键帧,夸张,第3天,21点",
-      "favorite": false,
-      "images": []
+      "title": "动画关键帧与夸张表演模板",
+      "zh": "[角色固定描述]，动作[一句话]，关键帧序列：起势[蓄力姿态]→爆发[最大幅度姿态，身体反应写具体]→收势[定格]，夸张比例与透视，速度线/残影，[风格锚点]，动作设定图"
     },
     {
       "category": "动态",
-      "title": "VFX特效分层模板",
-      "zh": "[触发事件]特效，分层：核心闪光[形状+颜色]，粒子[形状/数量感/运动方向：金粉上飘、碎纸四散]，拖尾[路径与残影]，冲击波/光晕[扩散方式]，持续[短促爆发/持续呼吸]，黑底特效素材，[风格锚点]",
       "en": "VFX for [trigger event], layered: core flash [shape and color], particles [shape, density, motion: golden dust rising, paper scraps scattering], trails [path and afterimage], shockwave/glow [how it expands], timing [short burst / looping pulse], effect asset on black background, [style anchor]",
+      "favorite": false,
+      "images": [],
       "negative": "no characters, no scene background, no text, no muddy colors, no excessive clutter",
       "notes": "第3天大课：特效按层拆才有打击感——核心闪光定瞬间、粒子定质感、拖尾定轨迹、光晕定范围。例：21点绝杀=金色核心+扑克碎纸+牌路拖尾；爆牌=暗红裂纹光+灰烬下落；内力出招=青色气劲拖尾。黑底出图方便后期叠加（screen混合）。粒子写运动方向，别只写「很多粒子」，方向决定情绪：上飘=奖励，下落=惩罚，四散=爆炸。",
       "tags": "动态,VFX,特效,粒子,打击感,第3天,21点",
+      "title": "VFX特效分层模板",
+      "zh": "[触发事件]特效，分层：核心闪光[形状+颜色]，粒子[形状/数量感/运动方向：金粉上飘、碎纸四散]，拖尾[路径与残影]，冲击波/光晕[扩散方式]，持续[短促爆发/持续呼吸]，黑底特效素材，[风格锚点]"
+    },
+    {
+      "category": "材质",
+      "en": "PBR material of polished brass: warm golden albedo, low roughness with sharp glossy reflections, polished brighter on worn edges, metallic, normal detail of fine scratches and slight oxidation patina, flat material preview, even neutral lighting",
       "favorite": false,
-      "images": []
+      "images": [
+        {
+          "file": "images/material-polished-brass.webp",
+          "label": "抛光黄铜材质球",
+          "ref": "entry-44"
+        }
+      ],
+      "negative": "no baked shadows, no baked highlights, no scene background, no text, no rust, no matte finish",
+      "notes": "主流材质库：怀表、骰盅包边、门环、灯具、奖杯。验收：反射带暖黄色调（区别于银白钢），高光锐但不死白；做旧就调高粗糙度+加氧化，不要改底色。",
+      "tags": "材质,金属,黄铜,PBR,民国",
+      "title": "材质·抛光黄铜",
+      "zh": "抛光黄铜的PBR材质：底色暖金黄色，粗糙度低、高光锐利，边缘磨损处更亮，金属度为金属，表面凹凸为细微划痕与轻微氧化包浆，材质平铺预览，均匀中性光"
+    },
+    {
+      "category": "材质",
+      "en": "PBR material of dark red lacquered wood: deep red lacquer albedo with faint wood grain showing through, low roughness with soft glossy reflections, non-metallic, smooth normal detail with tiny lacquer wear on edges revealing wood, well kept with age, flat material preview, even neutral lighting",
+      "favorite": false,
+      "images": [
+        {
+          "file": "images/material-lacquer-wood.webp",
+          "label": "深红漆木材质球",
+          "ref": "entry-45"
+        }
+      ],
+      "negative": "no baked shadows, no baked highlights, no scene background, no text, no matte finish, no bright red plastic",
+      "notes": "主流材质库：中式家具、牌桌、屏风、礼盒、UI边框质感。验收：红要深不要艳，反光柔和带层次；边缘露木是点睛，别大面积破损。你们晚宴UI就是这个质感。",
+      "tags": "材质,木材,漆木,中式,PBR,民国",
+      "title": "材质·深红漆木",
+      "zh": "深红漆木的PBR材质：底色深红色漆面下透出隐约木纹，粗糙度低、漆面光亮反光柔和，金属度为非金属，表面凹凸平整仅边缘有细小漆面磨损露木，保养良好带岁月感，材质平铺预览，均匀中性光"
+    },
+    {
+      "category": "材质",
+      "en": "PBR material of brushed stainless steel: silver-gray albedo, medium roughness with reflections stretched into fine bands, metallic, normal detail of fine unidirectional brush lines, slight use marks, flat material preview, even neutral lighting",
+      "favorite": false,
+      "images": [
+        {
+          "file": "images/material-brushed-steel.webp",
+          "label": "拉丝不锈钢材质球",
+          "ref": "entry-46"
+        }
+      ],
+      "negative": "no baked shadows, no baked highlights, no scene background, no text, no mirror polish, no rust",
+      "notes": "主流材质库：现代器械、厨房、电梯、科幻道具。验收：拉丝方向必须一致，反光是拉长的光带不是镜面倒影；民国题材少用，出现就显现代。",
+      "tags": "材质,金属,不锈钢,拉丝,PBR",
+      "title": "材质·拉丝不锈钢",
+      "zh": "拉丝不锈钢的PBR材质：底色银灰色，粗糙度中等、反光被拉成细长光带，金属度为金属，表面凹凸为同方向细密拉丝纹，轻微使用痕迹，材质平铺预览，均匀中性光"
+    },
+    {
+      "category": "材质",
+      "en": "PBR material of oxidized rusted iron: orange-brown rust patches over dark gray iron albedo, high roughness with almost no reflection, metallic base with non-metal rust layer, normal detail of corrosion pits, flaking and granular buildup, heavily aged, flat material preview, even neutral lighting",
+      "favorite": false,
+      "images": [
+        {
+          "file": "images/material-rusted-iron.webp",
+          "label": "氧化生锈金属材质球",
+          "ref": "entry-47"
+        }
+      ],
+      "negative": "no baked shadows, no baked highlights, no scene background, no text, no shiny metal, no clean surface",
+      "notes": "主流材质库：废弃场景、旧武器、铁门、工业风。验收：锈是斑块状不是均匀染色，边缘和低洼处锈更重；锈层粗糙度拉满，和裸露金属形成对比。",
+      "tags": "材质,金属,生锈,氧化,做旧,PBR",
+      "title": "材质·氧化生锈金属",
+      "zh": "氧化生锈铁金属的PBR材质：底色橙褐色锈斑与深灰铁面交错，粗糙度高、几乎无反光，金属度为金属但锈层处非金属，表面凹凸为锈蚀坑洼、剥落与颗粒堆积，明显老化，材质平铺预览，均匀中性光"
+    },
+    {
+      "category": "材质",
+      "en": "PBR material of raw natural wood: warm brown albedo with light and dark wood grain rings, high roughness matte finish, non-metallic, normal detail of grain grooves and small knots, slight patina, flat material preview, even neutral lighting",
+      "favorite": false,
+      "images": [
+        {
+          "file": "images/material-raw-wood.webp",
+          "label": "原木木纹材质球",
+          "ref": "entry-48"
+        }
+      ],
+      "negative": "no baked shadows, no baked highlights, no scene background, no text, no glossy varnish, no plastic look",
+      "notes": "主流材质库：桌椅、地板、木箱、牌桌边框。验收：木纹方向顺着物体长边，纹理疏密有变化不要均匀条纹；无缝平铺时注意年轮别断。",
+      "tags": "材质,木材,原木,木纹,PBR,民国",
+      "title": "材质·原木木纹",
+      "zh": "原木的PBR材质：底色暖棕色带深浅木纹年轮，粗糙度高、哑光，金属度为非金属，表面凹凸为木纹沟壑与细小木结，轻微包浆，材质平铺预览，均匀中性光"
+    },
+    {
+      "category": "材质",
+      "en": "PBR material of silk brocade: emerald and gold floral jacquard albedo, low roughness with flowing silky sheen shifting with viewing angle, non-metallic, very fine normal detail of woven jacquard pattern relief, smooth and draping, flat material preview, even neutral lighting",
+      "favorite": false,
+      "images": [
+        {
+          "file": "images/material-silk-brocade.webp",
+          "label": "丝绸锦缎材质球",
+          "ref": "entry-49"
+        }
+      ],
+      "negative": "no baked shadows, no baked highlights, no scene background, no text, no matte cotton look, no sequins",
+      "notes": "主流材质库：旗袍、马褂、屏风、礼盒内衬。验收：光泽是流动的色带不是亮片闪点，暗纹在光下才显形；和棉麻对比记：丝绸低粗糙、棉麻高粗糙。",
+      "tags": "材质,丝绸,锦缎,旗袍,PBR,民国",
+      "title": "材质·丝绸锦缎",
+      "zh": "丝绸锦缎的PBR材质：底色墨绿与金色花卉暗纹交织，粗糙度低、带流动的丝光泽随角度变色，金属度为非金属，表面凹凸极细腻仅见提花纹样起伏，垂顺光滑，材质平铺预览，均匀中性光"
+    },
+    {
+      "category": "材质",
+      "en": "PBR material of clear glass: nearly colorless transparent albedo, extremely low roughness with sharp mirror reflections, non-metallic, perfectly smooth normal detail, refraction with slight green tint on thick edges, clean without scratches, flat material preview, even neutral lighting",
+      "favorite": false,
+      "images": [
+        {
+          "file": "images/material-glass.webp",
+          "label": "玻璃材质球",
+          "ref": "entry-50"
+        }
+      ],
+      "negative": "no baked shadows, no baked highlights, no scene background, no text, no frosted blur, no opaque surface",
+      "notes": "主流材质库：酒杯、窗户、眼镜、灯罩、药瓶。验收：玻璃靠反射+折射成立，底色越淡越真；做旧加划痕和灰尘时调高粗糙度。透明材质是图生3D的坑，概念图阶段慎用。",
+      "tags": "材质,玻璃,透明,折射,PBR",
+      "title": "材质·玻璃",
+      "zh": "透明玻璃的PBR材质：底色近乎无色透明，粗糙度极低、镜面反射锐利，金属度为非金属，表面凹凸完全平滑，带折射与边缘微绿的厚度感，干净无划痕，材质平铺预览，均匀中性光"
+    },
+    {
+      "category": "材质",
+      "en": "PBR material of brown leather: dark brown albedo with mottled tonal variation, medium roughness semi-matte with soft sheen, non-metallic, normal detail of fine pores, natural grain and creases, edges polished with patina, flat material preview, even neutral lighting",
+      "favorite": false,
+      "images": [
+        {
+          "file": "images/material-leather.webp",
+          "label": "皮革材质球",
+          "ref": "entry-51"
+        }
+      ],
+      "negative": "no baked shadows, no baked highlights, no scene background, no text, no plastic look, no mirror gloss",
+      "notes": "主流材质库：皮椅、皮箱、枪套、牌盒、腰带。验收：毛孔纹理要细不要橘皮大颗粒，折痕只出现在受力处；磨亮的边角最显质感。",
+      "tags": "材质,皮革,PBR,民国",
+      "title": "材质·皮革",
+      "zh": "棕色皮革的PBR材质：底色深棕色带深浅斑驳，粗糙度中等、半哑光带柔和反光，金属度为非金属，表面凹凸为细密毛孔、天然纹理与折痕，边角磨亮带包浆，材质平铺预览，均匀中性光"
+    },
+    {
+      "category": "材质",
+      "en": "PBR material of cotton linen fabric: off-white beige albedo with natural fiber tonal variation, high roughness fully matte, non-metallic, normal detail of woven warp and weft threads with fine fuzz, slight wrinkles, flat material preview, even neutral lighting",
+      "favorite": false,
+      "images": [
+        {
+          "file": "images/material-cotton-linen.webp",
+          "label": "棉麻布料材质球",
+          "ref": "entry-52"
+        }
+      ],
+      "negative": "no baked shadows, no baked highlights, no scene background, no text, no sheen, no smooth plastic",
+      "notes": "主流材质库：长衫、桌布、布袋、窗帘、平民服饰。验收：织纹要能看出经纬方向，哑光无反光；染色版只换底色，织纹保留。",
+      "tags": "材质,布料,棉麻,织纹,PBR,民国",
+      "title": "材质·棉麻布料",
+      "zh": "棉麻布料的PBR材质：底色米白色带天然纤维色差，粗糙度高、完全哑光，金属度为非金属，表面凹凸为经纬交织的织纹与细小毛羽，轻微褶皱，材质平铺预览，均匀中性光"
+    },
+    {
+      "category": "材质",
+      "en": "PBR material of blue-and-white porcelain glaze: clean white glazed albedo with cobalt blue floral pattern, extremely low roughness with sharp glossy highlights, non-metallic, smooth normal detail with pattern under glaze, fine crackle lines, flat material preview, even neutral lighting",
+      "favorite": false,
+      "images": [
+        {
+          "file": "images/material-porcelain.webp",
+          "label": "陶瓷釉面材质球",
+          "ref": "entry-53"
+        }
+      ],
+      "negative": "no baked shadows, no baked highlights, no scene background, no text, no matte clay, no rough earthenware",
+      "notes": "主流材质库：茶具、酒壶、花瓶、餐具。验收：釉面高光要锐、纹样在釉下有深度感；粗陶是另一档（高粗糙无釉），别混。",
+      "tags": "材质,陶瓷,青花,釉面,PBR,民国",
+      "title": "材质·陶瓷釉面",
+      "zh": "青花陶瓷釉面的PBR材质：底色洁白釉面带钴蓝花卉纹样，粗糙度极低、釉面高光锐利，金属度为非金属，表面凹凸平滑仅釉下纹样，带细微开片冰裂纹，材质平铺预览，均匀中性光"
+    },
+    {
+      "category": "材质",
+      "en": "PBR material of xuan rice paper: warm white albedo with natural fibrous texture, extremely high roughness fully matte and light-absorbing, non-metallic, normal detail of fine paper fibers and gentle undulation, rough deckled edges, flat material preview, even neutral lighting",
+      "favorite": false,
+      "images": [
+        {
+          "file": "images/material-xuan-paper.webp",
+          "label": "宣纸纸张材质球",
+          "ref": "entry-54"
+        }
+      ],
+      "negative": "no baked shadows, no baked highlights, no scene background, no text, no glossy coating, no pure white plastic",
+      "notes": "主流材质库：书信、字画、银票、扑克牌面底、灯笼纸。验收：暖白不要死白，纤维纹理近看有、远看匀；牌面做旧就加泛黄和折痕。",
+      "tags": "材质,纸张,宣纸,PBR,民国",
+      "title": "材质·宣纸纸张",
+      "zh": "宣纸的PBR材质：底色暖白色带天然纤维絮状纹理，粗糙度极高、完全哑光吸光，金属度为非金属，表面凹凸为细密纸纤维与轻微起伏，边缘毛糙，材质平铺预览，均匀中性光"
+    },
+    {
+      "category": "材质",
+      "en": "PBR material of white marble: clean white albedo with flowing gray stone veins, low roughness with soft polished reflections, non-metallic, flat normal detail with extremely fine stone grain, flat material preview, even neutral lighting",
+      "favorite": false,
+      "images": [
+        {
+          "file": "images/material-marble.webp",
+          "label": "大理石石材材质球",
+          "ref": "entry-55"
+        }
+      ],
+      "negative": "no baked shadows, no baked highlights, no scene background, no text, no rough rock, no repeating pattern",
+      "notes": "主流材质库：地面、台面、石桌、建筑柱体。验收：石纹脉络要流动不规则、粗细有变化，均匀条纹就是假的；抛光版低粗糙，哑光版调高粗糙度即可。",
+      "tags": "材质,石材,大理石,PBR",
+      "title": "材质·大理石石材",
+      "zh": "白色大理石的PBR材质：底色洁白带灰色流动石纹脉络，粗糙度低、抛光面反光柔和，金属度为非金属，表面凹凸平整带极细微石材颗粒，材质平铺预览，均匀中性光"
+    },
+    {
+      "category": "材质",
+      "en": "PBR material of jadeite jade: emerald green albedo with white cloudy inclusions, low roughness with warm polished luster, non-metallic, perfectly smooth normal detail, translucent subsurface glow, flat material preview, even neutral lighting",
+      "favorite": false,
+      "images": [
+        {
+          "file": "images/material-jade.webp",
+          "label": "玉石翡翠材质球",
+          "ref": "entry-56"
+        }
+      ],
+      "negative": "no baked shadows, no baked highlights, no scene background, no text, no opaque plastic green, no rough stone",
+      "notes": "主流材质库：玉佩、扳指、摆件、首饰。验收：玉的灵魂是半透明透光（次表面散射），纯绿不透光就是塑料；云絮内含物要自然过渡不要斑点。",
+      "tags": "材质,玉石,翡翠,半透明,PBR,民国",
+      "title": "材质·玉石翡翠",
+      "zh": "翡翠玉石的PBR材质：底色翠绿带白色云絮状内含物，粗糙度低、抛光后温润光泽，金属度为非金属，表面凹凸完全平滑，带半透明的内部透光感，材质平铺预览，均匀中性光"
+    },
+    {
+      "category": "材质",
+      "en": "PBR material of deep green card table felt: uniform deep green albedo, extremely high roughness fully matte and light-absorbing, non-metallic, normal detail of fine dense short wool fibers, slight use impressions and locally worn lighter patches, flat material preview, even neutral lighting",
+      "favorite": false,
+      "images": [
+        {
+          "file": "images/material-green-felt.webp",
+          "label": "牌桌呢面材质球",
+          "ref": "entry-57"
+        }
+      ],
+      "negative": "no baked shadows, no baked highlights, no scene background, no text, no sheen, no woven pattern",
+      "notes": "主流材质库：牌桌桌面、台球桌、赌场台面。验收：呢面是短绒不是织纹，看不出经纬；深绿哑光衬牌面，磨浅的局部最显真实。21点牌桌直接用。",
+      "tags": "材质,呢面,牌桌,PBR,民国,21点",
+      "title": "材质·牌桌呢面",
+      "zh": "深绿牌桌呢面的PBR材质：底色深绿色均匀，粗糙度极高、完全哑光吸光，金属度为非金属，表面凹凸为细密短绒毛纤维，带轻微使用压痕与局部磨浅，材质平铺预览，均匀中性光"
+    },
+    {
+      "category": "材质",
+      "en": "PBR material of gray-blue Chinese brick wall: blue-gray brick albedo with tonal variation and mortar joints, high roughness matte, non-metallic, normal detail of rough brick grain, chipped edges and recessed mortar, weathered with local water stains, flat material preview, even neutral lighting",
+      "favorite": false,
+      "images": [
+        {
+          "file": "images/material-blue-brick.webp",
+          "label": "青砖石墙材质球",
+          "ref": "entry-58"
+        }
+      ],
+      "negative": "no baked shadows, no baked highlights, no scene background, no text, no red brick, no smooth concrete",
+      "notes": "主流材质库：石库门、老街巷、院墙、建筑外立面。验收：砖块色差和灰缝凹陷是关键，整齐划一就是贴图感；无缝平铺时砖缝要对齐。",
+      "tags": "材质,青砖,石墙,建筑,PBR,民国",
+      "title": "材质·青砖石墙",
+      "zh": "青砖墙面的PBR材质：底色青灰色砖块带深浅色差与灰缝，粗糙度高、哑光，金属度为非金属，表面凹凸为砖面粗糙颗粒、边角磕碰与灰缝凹陷，带岁月风化与局部水渍，材质平铺预览，均匀中性光"
+    },
+    {
+      "category": "材质",
+      "en": "PBR material of matte rubber and plastic: uniform pure black albedo without texture, high roughness soft-touch matte with almost no reflection, non-metallic, perfectly smooth normal detail with extremely fine frosted grain, flat material preview, even neutral lighting",
+      "favorite": false,
+      "images": [
+        {
+          "file": "images/material-matte-rubber.webp",
+          "label": "哑光橡胶塑料材质球",
+          "ref": "entry-59"
+        }
+      ],
+      "negative": "no baked shadows, no baked highlights, no scene background, no text, no glossy plastic, no reflections",
+      "notes": "主流材质库：现代道具、手柄、轮胎、按钮、科幻装备。验收：哑光塑料靠「没有反光」成立，一旦出高光就变廉价亮面塑料；彩色版只换底色。民国题材基本不用。",
+      "tags": "材质,橡胶,塑料,哑光,PBR",
+      "title": "材质·哑光橡胶塑料",
+      "zh": "哑光橡胶塑料的PBR材质：底色纯黑均匀无纹理，粗糙度高、柔触哑光几乎无反光，金属度为非金属，表面凹凸完全平滑带极细微磨砂颗粒，材质平铺预览，均匀中性光"
     }
   ],
-  "exported_at": "2026-12-24 (43 entries)"
+  "exported_at": "2026-12-24 (59 entries)"
 }
