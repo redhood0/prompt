@@ -603,7 +603,73 @@
       "tags": "建模,三视图,turnaround,第2天",
       "favorite": false,
       "images": []
+    },
+    {
+      "category": "材质",
+      "title": "PBR材质四问模板",
+      "zh": "[物体/部位]的PBR材质：底色[颜色与图案]，粗糙度[哑光/半光/高光，磨损处更亮]，金属度[金属/非金属]，表面凹凸[划痕/织纹/雕刻/锈斑]，[新旧程度：氧化、包浆、积灰]，材质平铺预览，均匀中性光",
+      "en": "PBR material for [object/part]: albedo [base color and pattern], roughness [matte/semi-gloss/glossy, polished on worn edges], metallic [metal/non-metal], normal detail [scratches, fabric weave, engraving, rust spots], [age: oxidation, patina, dust], flat material preview, even neutral lighting",
+      "negative": "no baked shadows, no baked highlights, no scene background, no perspective, no text",
+      "notes": "第3天大课：PBR别只写「黄铜质感」，按四问拆——底色albedo管颜色、粗糙度roughness管反光糊不糊、金属度metallic管是不是金属、法线normal管凹凸细节。例：黄铜怀表=暗金底色+边缘磨亮+金属+细划痕+氧化包浆；长衫=深青底色+高粗糙哑光+非金属+棉布织纹。最大坑：把阴影高光烘进底色图，换个光照就穿帮，所以写均匀中性光、no baked shadows。",
+      "tags": "材质,PBR,roughness,第3天,民国,21点",
+      "favorite": false,
+      "images": []
+    },
+    {
+      "category": "材质",
+      "title": "无缝贴图与手绘纹理模板",
+      "zh": "[材质/图案]无缝平铺贴图，正面平铺满幅，图案均匀分布可四方连续，[手绘笔触/写实细节]，[主色+辅色]，均匀光照无阴影，游戏纹理素材",
+      "en": "seamless tileable texture of [material/pattern], flat top-down full-frame, evenly distributed pattern, tileable on all four sides, [hand-painted brushstrokes/realistic detail], [main + accent colors], even lighting with no shadows, game texture asset",
+      "negative": "no seams, no borders, no vignette, no shadows, no perspective, no single centered object, no text",
+      "notes": "第3天大课：贴图和概念图是反的——不要主体、不要构图、不要光影，只要能四方平铺的一块皮。例：牌桌深绿呢面、石库门青砖墙、旗袍暗纹锦缎、宣纸纹。验收法：把图2x2拼起来看接缝，接缝明显就让AI重做或后期偏移修边。手绘风游戏统一加 hand-painted，别一张写实一张手绘拼一起。",
+      "tags": "材质,贴图,无缝,平铺,第3天,民国",
+      "favorite": false,
+      "images": []
+    },
+    {
+      "category": "渲染",
+      "title": "光照与渲染氛围模板",
+      "zh": "[场景/角色]，主光[方向+色温：左侧暖黄台灯/窗外冷月光]，辅光[弱环境光颜色]，轮廓光[勾边颜色]，[体积光/烟雾/浮尘]，明暗对比[强/柔]，[风格锚点]，游戏渲染效果图",
+      "en": "[scene/character], key light [direction and color temperature: warm desk lamp from the left / cold moonlight through window], soft fill light [ambient color], rim light [edge color], [volumetric light, haze, floating dust], [strong/soft] chiaroscuro contrast, [style anchor], game render",
+      "negative": "no flat lighting, no overexposed whites, no muddy shadows, no modern light sources",
+      "notes": "第3天大课：光照三件套——主光定方向和情绪，辅光别让暗部死黑，轮廓光把人从背景里抠出来。冷暖对撞最出民国夜戏：屋里暖黄油灯+窗外青蓝月光。HDRI是给3D场景的环境光贴图，写提示词时等价于「环境光颜色+方向」，概念图阶段写清三光就够。体积光/浮尘是氛围作弊器，但别滥用，糊主体。",
+      "tags": "渲染,光照,三点布光,氛围,第3天,民国",
+      "favorite": false,
+      "images": []
+    },
+    {
+      "category": "渲染",
+      "title": "Shader提问模板",
+      "zh": "引擎[UE5/Unity版本]，目标效果[一句话：扑克牌边缘金色流光]，用在[材质/后期/粒子]上，输入[贴图/参数]，可调参数[颜色、速度、强度]，性能预算[移动端/PC，目标帧率]，请给完整代码+每段注释+接线/节点说明+验收方法：怎么调参数验证效果",
+      "en": "Engine [UE5/Unity version], goal effect [one line: golden light flowing along card edges], applied to [material/post-process/particles], inputs [textures/parameters], tunable parameters [color, speed, intensity], performance budget [mobile/PC, target FPS], give complete code with comments, wiring/node setup, and how to verify by tweaking parameters",
+      "negative": "",
+      "notes": "第3天大课：让AI写Shader和让它画图一个道理——别只说「做个好看的发光」，要给引擎版本、效果一句话、挂在哪、可调参数、性能预算。例：爆牌时牌面红光呼吸、赢牌金边流光、内力拖尾。验收要写进提问：参数拉满拉零分别该看到什么，不然拿到代码也不知道对不对。报错时把完整报错+引擎版本贴回去，别只说「运行不了」。",
+      "tags": "渲染,Shader,UE5,Unity,第3天,代码",
+      "favorite": false,
+      "images": []
+    },
+    {
+      "category": "动态",
+      "title": "动画关键帧与夸张表演模板",
+      "zh": "[角色固定描述]，动作[一句话]，关键帧序列：起势[蓄力姿态]→爆发[最大幅度姿态，身体反应写具体]→收势[定格]，夸张比例与透视，速度线/残影，[风格锚点]，动作设定图",
+      "en": "[fixed character description], action [one line], keyframe sequence: anticipation [wind-up pose] -> impact [maximum pose with concrete body reactions] -> follow-through [held final pose], exaggerated proportions and foreshortening, speed lines and motion smear, [style anchor], animation keyframe sheet",
+      "negative": "no stiff pose, no identical frames, no extra limbs, no deformed hands, no text",
+      "notes": "第3天大课：动画提示词写三拍——起势蓄力、爆发最大、收势定格，缺起势动作就没力。情绪继续具象化（复考开司那课）：别写「很紧张」，写汗珠、瞪眼、手指发抖。red要的高冲击力靠夸张：前倾透视、手放大、衣摆飞起。例：侠客甩牌三连帧、爆牌后仰、赢牌拍桌。给AI视频/逐帧工具时同理，先锁角色卡再写动作。",
+      "tags": "动态,动画,关键帧,夸张,第3天,21点",
+      "favorite": false,
+      "images": []
+    },
+    {
+      "category": "动态",
+      "title": "VFX特效分层模板",
+      "zh": "[触发事件]特效，分层：核心闪光[形状+颜色]，粒子[形状/数量感/运动方向：金粉上飘、碎纸四散]，拖尾[路径与残影]，冲击波/光晕[扩散方式]，持续[短促爆发/持续呼吸]，黑底特效素材，[风格锚点]",
+      "en": "VFX for [trigger event], layered: core flash [shape and color], particles [shape, density, motion: golden dust rising, paper scraps scattering], trails [path and afterimage], shockwave/glow [how it expands], timing [short burst / looping pulse], effect asset on black background, [style anchor]",
+      "negative": "no characters, no scene background, no text, no muddy colors, no excessive clutter",
+      "notes": "第3天大课：特效按层拆才有打击感——核心闪光定瞬间、粒子定质感、拖尾定轨迹、光晕定范围。例：21点绝杀=金色核心+扑克碎纸+牌路拖尾；爆牌=暗红裂纹光+灰烬下落；内力出招=青色气劲拖尾。黑底出图方便后期叠加（screen混合）。粒子写运动方向，别只写「很多粒子」，方向决定情绪：上飘=奖励，下落=惩罚，四散=爆炸。",
+      "tags": "动态,VFX,特效,粒子,打击感,第3天,21点",
+      "favorite": false,
+      "images": []
     }
   ],
-  "exported_at": "2026-12-23 (37 entries)"
+  "exported_at": "2026-12-24 (43 entries)"
 }
