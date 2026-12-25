@@ -942,7 +942,62 @@
       "tags": "材质,橡胶,塑料,哑光,PBR",
       "title": "材质·哑光橡胶塑料",
       "zh": "哑光橡胶塑料的PBR材质：底色纯黑均匀无纹理，粗糙度高、柔触哑光几乎无反光，金属度为非金属，表面凹凸完全平滑带极细微磨砂颗粒，材质平铺预览，均匀中性光"
+    },
+    {
+      "category": "代码",
+      "en": "[Environment] Engine & version: {Unity 2022.3 / UE5.3}, language: {C# / C++ / Blueprint}.\n[Goal] One sentence: {implement blackjack dealer AI: hit below 17, stand on 17+, Ace counts as 1 or 11 whichever is better}.\n[Input/Output] Input: {hand array, current total}; Output: {hit/stand decision + final total}.\n[Constraints] Touch only {one file / one class}; no new plugins; don't change existing interfaces; expose key parameters as tunable variables with comments.\n[Acceptance] Give 3 test cases and verify them yourself: {A+6=17 stand; A+5+9=15 hit; K+Q=20 stand}, with expected results for each.\n[Delivery] Explain the approach first (max 5 lines), then full code, then a change list.",
+      "favorite": false,
+      "images": [],
+      "negative": "不要一次写整个系统；不要猜我没给的接口；不要省略测试用例；不要用已弃用的API",
+      "notes": "第4天大课模板1。核心：环境先行、一句话目标、约束锁范围、验收给测试用例。AI写代码翻车九成是需求没拆、范围没锁。一次只让它写一个功能，写完验收再下一个。",
+      "tags": "代码,AI写代码,需求拆解,验收,21点",
+      "title": "代码·让AI写功能（需求/约束/验收）",
+      "zh": "【环境】引擎与版本：{Unity 2022.3 / UE5.3}，语言：{C# / C++ / 蓝图}。\n【目标】一句话：{实现21点庄家AI：点数<17必须补牌，>=17停牌，A按1或11取最优}。\n【输入输出】输入：{手牌数组、当前点数}；输出：{补牌/停牌决定 + 最终点数}。\n【约束】只改{一个文件/一个类}；不引入新插件；不改已有接口；关键参数做成可调变量并写注释。\n【验收】给我3个测试用例并自测：{A+6=17停牌；A+5+9=15补牌；K+Q=20停牌}，逐个写预期结果。\n【交付】先讲思路（不超过5行），再给完整代码，最后列改动清单。"
+    },
+    {
+      "category": "代码",
+      "en": "[Environment] {Engine version + platform}.\n[Symptom] One sentence: {player A+K should be blackjack 21, but shows 11}.\n[Repro steps] 1.{deal} 2.{player gets Ace} 3.{draws King} -> always/sometimes {always}.\n[Expected vs Actual] Expected: {21 triggers finisher animation}; Actual: {shows 11, game continues}.\n[Log] Paste the full error with stack trace, not just the last line: {paste log}.\n[Minimal example] Paste only the failing function: {paste scoring function}; leave the rest untouched.\n[Requirements] Find and explain the root cause first, then give the minimal fix; no large refactors; tell me how to verify (what rerunning the repro steps should show).",
+      "favorite": false,
+      "images": [],
+      "negative": "不要只贴报错最后一行；不要说“有时候会出问题”不给步骤；不要让AI顺手重构无关代码",
+      "notes": "第4天大课模板2。改bug三件套：复现步骤、完整日志、最小例子。缺一样AI就开始猜，猜的修复往往按下葫芦浮起瓢。先定位根因再改，是防它乱改的保险。",
+      "tags": "代码,改bug,复现,日志,最小例子",
+      "title": "代码·让AI改bug（复现/日志/最小例子）",
+      "zh": "【环境】{引擎版本 + 平台}。\n【现象】一句话：{玩家拿到A+K应判21点绝杀，实际显示11点}。\n【复现步骤】1.{开局发牌} 2.{玩家拿到A} 3.{补到K} → 必现/偶现{必现}。\n【期望 vs 实际】期望：{21点触发绝杀动画}；实际：{显示11点，游戏继续}。\n【日志】贴完整报错（含堆栈，不要只贴最后一行）：{粘贴日志}。\n【最小例子】只贴出事的函数：{粘贴算点函数}，其余代码别动。\n【要求】先定位根因并解释，再给最小改动修复；不许大面积重构；修完告诉我怎么验证（复现步骤重跑一遍应看到什么）。"
+    },
+    {
+      "category": "音效",
+      "en": "SFX: {playing card sliding quickly across a felt table, short crisp whoosh}, {one-shot, 0.3 seconds}, {dry close-mic recording, no reverb}, {1930s Shanghai casino ambience, faint gramophone jazz in background}, clean game sound effect, no noise, seamless loop point (looping sounds only)\nMusic: {1930s Shanghai nightclub jazz, saxophone and piano, lazy swing rhythm}, {90 BPM}, {instrumental, no vocals}, {seamlessly loopable 2 minutes}, {tense variant: add pizzicato double bass and building drums}",
+      "favorite": false,
+      "images": [],
+      "negative": "no vocals, no lyrics, no modern electronic sounds, no distortion, no background chatter（音效类）",
+      "notes": "第4天大课模板3。音效四要素：声源动作/时长触发方式/录音质感/氛围背景；音乐四要素：年代流派/乐器/速度BPM/循环与变体。商用注意：AI生成音乐也要确认工具授权，旋律别撞已有名曲。",
+      "tags": "音效,音乐,BPM,循环,民国,爵士",
+      "title": "音效·音效与音乐提示词",
+      "zh": "音效：{纸牌快速划过桌面的沙沙声，短促清脆}，{单次触发，时长0.3秒}，{干燥近距离录音，无混响}，{民国赌场氛围，背景隐约留声机爵士乐}，游戏音效，干净无杂音，循环点平滑（循环类才写）\n音乐：{1930年代上海夜总会爵士乐，萨克斯与钢琴，慵懒摇摆节奏}，{BPM 90}，{无歌词纯器乐}，{可无缝循环2分钟}，{紧张局势版：加入低音提琴拨弦与渐强鼓点}"
+    },
+    {
+      "category": "模板",
+      "en": "Template format: fixed skeleton + {variable slots}. Example: {character card}, {action}, 1930s Shanghai calendar-poster advertising illustration style, warm tones, {composition}, {lighting}, no text, no watermark, no calendar grid, no deformed hands\nEntry checklist: title (category·purpose) / CN+EN prompt / negative prompt / notes (acceptance criteria + failure log)\nVersioning: what changed v1->v2, why, and how the output looked; never overwrite a good version, save as new\nReuse rule: check the library for an existing template first, change slots not the skeleton; if the skeleton must change, ask whether every image should change too",
+      "favorite": false,
+      "images": [],
+      "negative": "不要把一次性提示词原样入库（先抽变量）；不要只存英文不存中文；不要覆盖好版本",
+      "notes": "第4天大课模板4。词库的价值在骨架不在单张图：风格锚点+常驻负面词是骨架，角色/动作/构图是变量槽。备注写验收和翻车记录，下次才知道为什么这么写。",
+      "tags": "模板,词库管理,变量化,版本记录",
+      "title": "模板·提示词库管理（变量化/版本）",
+      "zh": "模板格式：固定骨架 + {变量槽}。例：{角色卡}，{动作}，1930年代上海月份牌广告插画风，暖色调，{构图}，{光线}，no text, no watermark, no calendar grid, no deformed hands\n入库四件套：标题（分类·用途）/ 中英提示词 / 负面词 / 备注（验收标准+翻车记录）\n版本记录：v1→v2改了什么、为什么改、出图效果如何；好用的别覆盖，另存新版\n复用规则：新图先查词库有没有同类模板，改变量槽不改骨架；骨架要改先想是不是所有图都该变"
+    },
+    {
+      "category": "模板",
+      "en": "Republic-era wuxia blackjack · full prompt chain (look up the matching library template each step, change the slots):\n1. Style: three-part style anchor (era+place / medium / color+texture) -> project skeleton\n2. Characters: character card (silhouette / 3-layer outfit / identifier) + reference image to lock the face\n3. Scenes: scene concept (era-detail checklist) + three-point lighting\n4. UI: top-middle-bottom layout + 4 button states + UI style kit, text set in engine\n5. To 3D: single complete object -> three-view orthographic sheet -> image-to-3D\n6. Materials: PBR four questions (albedo/roughness/metallic/normal, no baked lighting) + seamless texture 2x2 seam check\n7. Motion: 3-beat keyframes (wind-up/burst/settle, emotion as body reactions) + layered VFX on black\n8. Code: goal/constraints/acceptance; bug fixes with repro + log + minimal example\n9. Audio: SFX four elements + music BPM/loop/variants\n10. Throughout: standing negatives no text, no watermark, no calendar grid, no deformed hands; template-ize good prompts into the library, keep version notes",
+      "favorite": false,
+      "images": [],
+      "negative": "不要跳步（没定风格就出角色必返工）；不要每步换一套风格词",
+      "notes": "第4天大课模板5，结业手册。28课收成一条链：风格→角色→场景→UI→3D→材质→动态→代码→声音。每步的细节模板都在词库里，这条是索引。",
+      "tags": "模板,结业,提示词链,21点,整合",
+      "title": "模板·结业手册（一条龙提示词链）",
+      "zh": "民国武侠21点 · 完整提示词链（每步查词库对应模板，改变量槽）：\n1.定风格：风格锚点三段式（年代地点/媒介/色彩质感）→ 全项目骨架\n2.出角色：角色卡（剪影/服装三层/识别点）+ 参考图锁脸\n3.出场景：场景概念（时代细节清单）+ 光照三件套\n4.出UI：布局顶中底 + 按钮四状态 + UI风格四件套，文字回引擎排\n5.转3D：单体完整图 → 三视图（正交无透视）→ 图生3D\n6.贴材质：PBR四问（底色/粗糙度/金属度/法线，别烘光影）+ 无缝贴图2x2验缝\n7.加动态：动画三拍（起势/爆发/收势，情绪写身体反应）+ VFX分层黑底叠加\n8.写代码：需求/约束/验收三段式；改bug带复现+日志+最小例子\n9.配声音：音效四要素 + 音乐BPM/循环/变体\n10.全程：常驻负面词 no text, no watermark, no calendar grid, no deformed hands；好提示词抽变量入库，改版留记录"
     }
   ],
-  "exported_at": "2026-12-24 (59 entries)"
+  "exported_at": "2026-12-25 (64 entries)"
 }
